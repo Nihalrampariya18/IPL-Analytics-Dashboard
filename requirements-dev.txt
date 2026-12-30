@@ -1,0 +1,5 @@
+# Optional - only for running tests and regenerating the preview images
+-r requirements.txt
+pytest
+kaleido==0.2.1
+pillow

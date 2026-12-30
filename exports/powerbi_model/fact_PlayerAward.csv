@@ -1,0 +1,753 @@
+MatchID,Season,MatchDate,PlayerKey,AwardTeamKey,AwardTeamNameAsPlayed,OpponentKey,VenueKey,IsFinal,ResultType,MarginText,MatchLabel
+60,2008,2008-04-18,BB McCullum,KKR,Kolkata Knight Riders,RCB,M Chinnaswamy Stadium,0,Normal,140 runs,KKR vs RCB  ·  18 Apr 2008
+61,2008,2008-04-19,MEK Hussey,CSK,Chennai Super Kings,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,33 runs,CSK vs KXIP  ·  19 Apr 2008
+62,2008,2008-04-19,MF Maharoof,DC,Delhi Daredevils,RR,Feroz Shah Kotla,0,Normal,9 wickets,RR vs DC  ·  19 Apr 2008
+63,2008,2008-04-20,MV Boucher,RCB,Royal Challengers Bangalore,MI,Wankhede Stadium,0,Normal,5 wickets,MI vs RCB  ·  20 Apr 2008
+64,2008,2008-04-20,DJ Hussey,KKR,Kolkata Knight Riders,DCH,Eden Gardens,0,Normal,5 wickets,DCH vs KKR  ·  20 Apr 2008
+65,2008,2008-04-21,SR Watson,RR,Rajasthan Royals,KXIP,Sawai Mansingh Stadium,0,Normal,6 wickets,KXIP vs RR  ·  21 Apr 2008
+66,2008,2008-04-22,V Sehwag,DC,Delhi Daredevils,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 wickets,DCH vs DC  ·  22 Apr 2008
+67,2008,2008-04-23,ML Hayden,CSK,Chennai Super Kings,MI,"MA Chidambaram Stadium, Chepauk",0,Normal,6 runs,CSK vs MI  ·  23 Apr 2008
+68,2008,2008-04-24,YK Pathan,RR,Rajasthan Royals,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,3 wickets,DCH vs RR  ·  24 Apr 2008
+69,2008,2008-04-25,KC Sangakkara,KXIP,Kings XI Punjab,MI,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,66 runs,KXIP vs MI  ·  25 Apr 2008
+70,2008,2008-04-26,SR Watson,RR,Rajasthan Royals,RCB,M Chinnaswamy Stadium,0,Normal,7 wickets,RCB vs RR  ·  26 Apr 2008
+71,2008,2008-04-26,JDP Oram,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,9 wickets,KKR vs CSK  ·  26 Apr 2008
+72,2008,2008-04-27,AC Gilchrist,DCH,Deccan Chargers,MI,Dr DY Patil Sports Academy,0,Normal,10 wickets,MI vs DCH  ·  27 Apr 2008
+73,2008,2008-04-27,SM Katich,KXIP,Kings XI Punjab,DC,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,4 wickets,DC vs KXIP  ·  27 Apr 2008
+74,2008,2008-04-28,MS Dhoni,CSK,Chennai Super Kings,RCB,M Chinnaswamy Stadium,0,Normal,13 runs,CSK vs RCB  ·  28 Apr 2008
+75,2008,2008-04-29,ST Jayasuriya,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,7 wickets,KKR vs MI  ·  29 Apr 2008
+76,2008,2008-04-30,GD McGrath,DC,Delhi Daredevils,RCB,Feroz Shah Kotla,0,Normal,10 runs,DC vs RCB  ·  30 Apr 2008
+77,2008,2008-05-01,SE Marsh,KXIP,Kings XI Punjab,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,DCH vs KXIP  ·  01 May 2008
+78,2008,2008-05-01,SA Asnodkar,RR,Rajasthan Royals,KKR,Sawai Mansingh Stadium,0,Normal,45 runs,RR vs KKR  ·  01 May 2008
+79,2008,2008-05-02,V Sehwag,DC,Delhi Daredevils,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,8 wickets,CSK vs DC  ·  02 May 2008
+81,2008,2008-05-03,IK Pathan,KXIP,Kings XI Punjab,KKR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,9 runs,KXIP vs KKR  ·  03 May 2008
+111,2008,2008-05-03,P Kumar,RCB,Royal Challengers Bangalore,DCH,M Chinnaswamy Stadium,0,Normal,3 runs,RCB vs DCH  ·  03 May 2008
+82,2008,2008-05-04,SM Pollock,MI,Mumbai Indians,DC,Dr DY Patil Sports Academy,0,Normal,29 runs,MI vs DC  ·  04 May 2008
+83,2008,2008-05-04,Sohail Tanvir,RR,Rajasthan Royals,CSK,Sawai Mansingh Stadium,0,Normal,8 wickets,CSK vs RR  ·  04 May 2008
+84,2008,2008-05-05,S Sreesanth,KXIP,Kings XI Punjab,RCB,M Chinnaswamy Stadium,0,Normal,6 wickets,RCB vs KXIP  ·  05 May 2008
+85,2008,2008-05-06,AC Gilchrist,DCH,Deccan Chargers,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,7 wickets,CSK vs DCH  ·  06 May 2008
+86,2008,2008-05-07,A Nehra,MI,Mumbai Indians,RR,Dr DY Patil Sports Academy,0,Normal,7 wickets,RR vs MI  ·  07 May 2008
+87,2008,2008-05-08,MS Dhoni,CSK,Chennai Super Kings,DC,Feroz Shah Kotla,0,Normal,4 wickets,DC vs CSK  ·  08 May 2008
+88,2008,2008-05-08,SC Ganguly,KKR,Kolkata Knight Riders,RCB,Eden Gardens,0,Normal,5 runs,KKR vs RCB  ·  08 May 2008
+89,2008,2008-05-09,YK Pathan,RR,Rajasthan Royals,DCH,Sawai Mansingh Stadium,0,Normal,8 wickets,DCH vs RR  ·  09 May 2008
+91,2008,2008-05-10,L Balaji,CSK,Chennai Super Kings,KXIP,"MA Chidambaram Stadium, Chepauk",0,Normal,18 runs,CSK vs KXIP  ·  10 May 2008
+92,2008,2008-05-11,SC Ganguly,KKR,Kolkata Knight Riders,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,23 runs,KKR vs DCH  ·  11 May 2008
+93,2008,2008-05-11,SR Watson,RR,Rajasthan Royals,DC,Sawai Mansingh Stadium,0,Normal,3 wickets,DC vs RR  ·  11 May 2008
+94,2008,2008-05-12,SE Marsh,KXIP,Kings XI Punjab,RCB,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,9 wickets,RCB vs KXIP  ·  12 May 2008
+95,2008,2008-05-13,Shoaib Akhtar,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,23 runs,KKR vs DC  ·  13 May 2008
+96,2008,2008-05-14,ST Jayasuriya,MI,Mumbai Indians,CSK,Wankhede Stadium,0,Normal,9 wickets,CSK vs MI  ·  14 May 2008
+98,2008,2008-05-15,A Mishra,DC,Delhi Daredevils,DCH,Feroz Shah Kotla,0,Normal,12 runs,DC vs DCH  ·  15 May 2008
+99,2008,2008-05-16,SM Pollock,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,8 wickets,KKR vs MI  ·  16 May 2008
+100,2008,2008-05-17,DPMD Jayawardene,KXIP,Kings XI Punjab,DC,Feroz Shah Kotla,0,Normal,6 runs (D/L),DC vs KXIP  ·  17 May 2008
+101,2008,2008-05-17,GC Smith,RR,Rajasthan Royals,RCB,Sawai Mansingh Stadium,0,Normal,65 runs,RR vs RCB  ·  17 May 2008
+102,2008,2008-05-18,DJ Bravo,MI,Mumbai Indians,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,25 runs,MI vs DCH  ·  18 May 2008
+103,2008,2008-05-18,M Ntini,CSK,Chennai Super Kings,KKR,Eden Gardens,0,Normal,3 runs (D/L),KKR vs CSK  ·  18 May 2008
+104,2008,2008-05-19,SP Goswami,DC,Delhi Daredevils,RCB,M Chinnaswamy Stadium,0,Normal,5 wickets,RCB vs DC  ·  19 May 2008
+105,2008,2008-05-20,YK Pathan,RR,Rajasthan Royals,KKR,Eden Gardens,0,Normal,6 wickets,KKR vs RR  ·  20 May 2008
+106,2008,2008-05-21,SE Marsh,KXIP,Kings XI Punjab,MI,Wankhede Stadium,0,Normal,1 run,KXIP vs MI  ·  21 May 2008
+107,2008,2008-05-21,A Kumble,RCB,Royal Challengers Bangalore,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,14 runs,RCB vs CSK  ·  21 May 2008
+108,2008,2008-05-23,SE Marsh,KXIP,Kings XI Punjab,DCH,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,DCH vs KXIP  ·  23 May 2008
+109,2008,2008-05-24,KD Karthik,DC,Delhi Daredevils,MI,Feroz Shah Kotla,0,Normal,5 wickets,MI vs DC  ·  24 May 2008
+110,2008,2008-05-24,JA Morkel,RR,Rajasthan Royals,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,10 runs,RR vs CSK  ·  24 May 2008
+80,2008,2008-05-25,R Vinay Kumar,RCB,Royal Challengers Bangalore,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,DCH vs RCB  ·  25 May 2008
+112,2008,2008-05-25,Umar Gul,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,3 wickets,KXIP vs KKR  ·  25 May 2008
+113,2008,2008-05-26,Sohail Tanvir,RR,Rajasthan Royals,MI,Sawai Mansingh Stadium,0,Normal,5 wickets,MI vs RR  ·  26 May 2008
+114,2008,2008-05-27,SK Raina,CSK,Chennai Super Kings,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,DCH vs CSK  ·  27 May 2008
+90,2008,2008-05-28,CRD Fernando,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,9 wickets,RCB vs MI  ·  28 May 2008
+97,2008,2008-05-28,SE Marsh,KXIP,Kings XI Punjab,RR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,41 runs,KXIP vs RR  ·  28 May 2008
+115,2008,2008-05-30,SR Watson,RR,Rajasthan Royals,DC,Wankhede Stadium,0,Normal,105 runs,RR vs DC  ·  30 May 2008
+116,2008,2008-05-31,M Ntini,CSK,Chennai Super Kings,KXIP,Wankhede Stadium,0,Normal,9 wickets,KXIP vs CSK  ·  31 May 2008
+117,2008,2008-06-01,YK Pathan,RR,Rajasthan Royals,CSK,Dr DY Patil Sports Academy,1,Normal,3 wickets,CSK vs RR  ·  01 Jun 2008
+118,2009,2009-04-18,SR Tendulkar,MI,Mumbai Indians,CSK,Newlands,0,Normal,19 runs,MI vs CSK  ·  18 Apr 2009
+119,2009,2009-04-18,R Dravid,RCB,Royal Challengers Bangalore,RR,Newlands,0,Normal,75 runs,RCB vs RR  ·  18 Apr 2009
+120,2009,2009-04-19,DL Vettori,DC,Delhi Daredevils,KXIP,Newlands,0,Normal,10 wickets (D/L),KXIP vs DC  ·  19 Apr 2009
+121,2009,2009-04-19,RP Singh,DCH,Deccan Chargers,KKR,Newlands,0,Normal,8 wickets,KKR vs DCH  ·  19 Apr 2009
+122,2009,2009-04-20,M Muralitharan,CSK,Chennai Super Kings,RCB,St George's Park,0,Normal,92 runs,CSK vs RCB  ·  20 Apr 2009
+123,2009,2009-04-21,CH Gayle,KKR,Kolkata Knight Riders,KXIP,Kingsmead,0,Normal,11 runs (D/L),KXIP vs KKR  ·  21 Apr 2009
+124,2009,2009-04-22,AC Gilchrist,DCH,Deccan Chargers,RCB,Newlands,0,Normal,24 runs,DCH vs RCB  ·  22 Apr 2009
+125,2009,2009-04-23,AB de Villiers,DC,Delhi Daredevils,CSK,Kingsmead,0,Normal,9 runs,DC vs CSK  ·  23 Apr 2009
+126,2009,2009-04-23,YK Pathan,RR,Rajasthan Royals,KKR,Newlands,0,Tie,Super Over,RR vs KKR  ·  23 Apr 2009
+127,2009,2009-04-24,RS Bopara,KXIP,Kings XI Punjab,RCB,Kingsmead,0,Normal,7 wickets,RCB vs KXIP  ·  24 Apr 2009
+128,2009,2009-04-25,PP Ojha,DCH,Deccan Chargers,MI,Kingsmead,0,Normal,12 runs,DCH vs MI  ·  25 Apr 2009
+129,2009,2009-04-26,TM Dilshan,DC,Delhi Daredevils,RCB,St George's Park,0,Normal,6 wickets,RCB vs DC  ·  26 Apr 2009
+130,2009,2009-04-26,KC Sangakkara,KXIP,Kings XI Punjab,RR,Newlands,0,Normal,27 runs,KXIP vs RR  ·  26 Apr 2009
+131,2009,2009-04-27,HH Gibbs,DCH,Deccan Chargers,CSK,Kingsmead,0,Normal,6 wickets,CSK vs DCH  ·  27 Apr 2009
+132,2009,2009-04-27,SR Tendulkar,MI,Mumbai Indians,KKR,St George's Park,0,Normal,92 runs,MI vs KKR  ·  27 Apr 2009
+133,2009,2009-04-28,YK Pathan,RR,Rajasthan Royals,DC,SuperSport Park,0,Normal,5 wickets,DC vs RR  ·  28 Apr 2009
+134,2009,2009-04-29,MV Boucher,RCB,Royal Challengers Bangalore,KKR,Kingsmead,0,Normal,5 wickets,KKR vs RCB  ·  29 Apr 2009
+135,2009,2009-04-29,KC Sangakkara,KXIP,Kings XI Punjab,MI,Kingsmead,0,Normal,3 runs,KXIP vs MI  ·  29 Apr 2009
+136,2009,2009-04-30,DP Nannes,DC,Delhi Daredevils,DCH,SuperSport Park,0,Normal,6 wickets,DCH vs DC  ·  30 Apr 2009
+137,2009,2009-04-30,SK Raina,CSK,Chennai Super Kings,RR,SuperSport Park,0,Normal,38 runs,CSK vs RR  ·  30 Apr 2009
+138,2009,2009-05-01,JP Duminy,MI,Mumbai Indians,KKR,Buffalo Park,0,Normal,9 runs,MI vs KKR  ·  01 May 2009
+139,2009,2009-05-01,Yuvraj Singh,RCB,Royal Challengers Bangalore,KXIP,Kingsmead,0,Normal,8 runs,RCB vs KXIP  ·  01 May 2009
+140,2009,2009-05-02,YK Pathan,RR,Rajasthan Royals,DCH,St George's Park,0,Normal,3 wickets,DCH vs RR  ·  02 May 2009
+141,2009,2009-05-02,SB Jakati,CSK,Chennai Super Kings,DC,New Wanderers Stadium,0,Normal,18 runs,CSK vs DC  ·  02 May 2009
+142,2009,2009-05-03,DPMD Jayawardene,KXIP,Kings XI Punjab,KKR,St George's Park,0,Normal,6 wickets,KKR vs KXIP  ·  03 May 2009
+143,2009,2009-05-03,JH Kallis,RCB,Royal Challengers Bangalore,MI,New Wanderers Stadium,0,Normal,9 wickets,MI vs RCB  ·  03 May 2009
+144,2009,2009-05-04,MS Dhoni,CSK,Chennai Super Kings,DCH,Buffalo Park,0,Normal,78 runs,CSK vs DCH  ·  04 May 2009
+145,2009,2009-05-05,GC Smith,RR,Rajasthan Royals,KXIP,Kingsmead,0,Normal,78 runs,RR vs KXIP  ·  05 May 2009
+146,2009,2009-05-05,G Gambhir,DC,Delhi Daredevils,KKR,Kingsmead,0,Normal,9 wickets,KKR vs DC  ·  05 May 2009
+147,2009,2009-05-06,RG Sharma,DCH,Deccan Chargers,MI,SuperSport Park,0,Normal,19 runs,DCH vs MI  ·  06 May 2009
+148,2009,2009-05-07,A Singh,RR,Rajasthan Royals,RCB,SuperSport Park,0,Normal,7 wickets,RCB vs RR  ·  07 May 2009
+149,2009,2009-05-07,ML Hayden,CSK,Chennai Super Kings,KXIP,SuperSport Park,0,Normal,12 runs (D/L),CSK vs KXIP  ·  07 May 2009
+150,2009,2009-05-08,A Nehra,DC,Delhi Daredevils,MI,Buffalo Park,0,Normal,7 wickets,MI vs DC  ·  08 May 2009
+151,2009,2009-05-09,DPMD Jayawardene,KXIP,Kings XI Punjab,DCH,De Beers Diamond Oval,0,Normal,3 wickets,DCH vs KXIP  ·  09 May 2009
+152,2009,2009-05-09,S Badrinath,CSK,Chennai Super Kings,RR,De Beers Diamond Oval,0,Normal,7 wickets,RR vs CSK  ·  09 May 2009
+153,2009,2009-05-10,JP Duminy,MI,Mumbai Indians,RCB,St George's Park,0,Normal,16 runs,MI vs RCB  ·  10 May 2009
+154,2009,2009-05-10,A Mishra,DC,Delhi Daredevils,KKR,New Wanderers Stadium,0,Normal,7 wickets,KKR vs DC  ·  10 May 2009
+155,2009,2009-05-11,DR Smith,DCH,Deccan Chargers,RR,De Beers Diamond Oval,0,Normal,53 runs,DCH vs RR  ·  11 May 2009
+156,2009,2009-05-12,LRPL Taylor,RCB,Royal Challengers Bangalore,KKR,SuperSport Park,0,Normal,6 wickets,KKR vs RCB  ·  12 May 2009
+157,2009,2009-05-12,Harbhajan Singh,MI,Mumbai Indians,KXIP,SuperSport Park,0,Normal,8 wickets,KXIP vs MI  ·  12 May 2009
+158,2009,2009-05-13,R Bhatia,DC,Delhi Daredevils,DCH,Kingsmead,0,Normal,12 runs,DC vs DCH  ·  13 May 2009
+159,2009,2009-05-14,LRPL Taylor,RCB,Royal Challengers Bangalore,CSK,Kingsmead,0,Normal,2 wickets,CSK vs RCB  ·  14 May 2009
+160,2009,2009-05-14,SK Warne,RR,Rajasthan Royals,MI,Kingsmead,0,Normal,2 runs,RR vs MI  ·  14 May 2009
+161,2009,2009-05-15,B Lee,KXIP,Kings XI Punjab,DC,OUTsurance Oval,0,Normal,6 wickets,DC vs KXIP  ·  15 May 2009
+162,2009,2009-05-16,ML Hayden,CSK,Chennai Super Kings,MI,St George's Park,0,Normal,7 wickets,MI vs CSK  ·  16 May 2009
+163,2009,2009-05-16,RG Sharma,DCH,Deccan Chargers,KKR,New Wanderers Stadium,0,Normal,6 wickets,KKR vs DCH  ·  16 May 2009
+164,2009,2009-05-17,Yuvraj Singh,KXIP,Kings XI Punjab,DCH,New Wanderers Stadium,0,Normal,1 run,KXIP vs DCH  ·  17 May 2009
+165,2009,2009-05-17,AB de Villiers,DC,Delhi Daredevils,RR,OUTsurance Oval,0,Normal,14 runs,DC vs RR  ·  17 May 2009
+166,2009,2009-05-18,BJ Hodge,KKR,Kolkata Knight Riders,CSK,SuperSport Park,0,Normal,7 wickets,CSK vs KKR  ·  18 May 2009
+167,2009,2009-05-19,JH Kallis,RCB,Royal Challengers Bangalore,DC,New Wanderers Stadium,0,Normal,7 wickets,DC vs RCB  ·  19 May 2009
+168,2009,2009-05-20,LR Shukla,KKR,Kolkata Knight Riders,RR,Kingsmead,0,Normal,4 wickets,RR vs KKR  ·  20 May 2009
+169,2009,2009-05-20,M Muralitharan,CSK,Chennai Super Kings,KXIP,Kingsmead,0,Normal,24 runs,CSK vs KXIP  ·  20 May 2009
+170,2009,2009-05-21,V Sehwag,DC,Delhi Daredevils,MI,SuperSport Park,0,Normal,4 wickets,MI vs DC  ·  21 May 2009
+171,2009,2009-05-21,MK Pandey,RCB,Royal Challengers Bangalore,DCH,SuperSport Park,0,Normal,12 runs,RCB vs DCH  ·  21 May 2009
+172,2009,2009-05-22,AC Gilchrist,DCH,Deccan Chargers,DC,SuperSport Park,0,Normal,6 wickets,DC vs DCH  ·  22 May 2009
+173,2009,2009-05-23,MK Pandey,RCB,Royal Challengers Bangalore,CSK,New Wanderers Stadium,0,Normal,6 wickets,CSK vs RCB  ·  23 May 2009
+174,2009,2009-05-24,A Kumble,DCH,Deccan Chargers,RCB,New Wanderers Stadium,1,Normal,6 runs,DCH vs RCB  ·  24 May 2009
+175,2010,2010-03-12,AD Mathews,KKR,Kolkata Knight Riders,DCH,Dr DY Patil Sports Academy,0,Normal,11 runs,KKR vs DCH  ·  12 Mar 2010
+176,2010,2010-03-13,YK Pathan,MI,Mumbai Indians,RR,Brabourne Stadium,0,Normal,4 runs,MI vs RR  ·  13 Mar 2010
+177,2010,2010-03-13,G Gambhir,DC,Delhi Daredevils,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,5 wickets,KXIP vs DC  ·  13 Mar 2010
+178,2010,2010-03-14,MK Tiwary,KKR,Kolkata Knight Riders,RCB,Eden Gardens,0,Normal,7 wickets,RCB vs KKR  ·  14 Mar 2010
+179,2010,2010-03-14,WPUJC Vaas,DCH,Deccan Chargers,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,31 runs,DCH vs CSK  ·  14 Mar 2010
+180,2010,2010-03-15,V Sehwag,DC,Delhi Daredevils,RR,"Sardar Patel Stadium, Motera",0,Normal,6 wickets,RR vs DC  ·  15 Mar 2010
+181,2010,2010-03-16,JH Kallis,RCB,Royal Challengers Bangalore,KXIP,M Chinnaswamy Stadium,0,Normal,8 wickets,KXIP vs RCB  ·  16 Mar 2010
+182,2010,2010-03-16,MS Dhoni,CSK,Chennai Super Kings,KKR,Eden Gardens,0,Normal,55 runs,CSK vs KKR  ·  16 Mar 2010
+183,2010,2010-03-17,SR Tendulkar,MI,Mumbai Indians,DC,Feroz Shah Kotla,0,Normal,98 runs,MI vs DC  ·  17 Mar 2010
+184,2010,2010-03-18,JH Kallis,RCB,Royal Challengers Bangalore,RR,M Chinnaswamy Stadium,0,Normal,10 wickets,RR vs RCB  ·  18 Mar 2010
+185,2010,2010-03-19,ML Hayden,CSK,Chennai Super Kings,DC,Feroz Shah Kotla,0,Normal,5 wickets,DC vs CSK  ·  19 Mar 2010
+186,2010,2010-03-19,A Symonds,DCH,Deccan Chargers,KXIP,Barabati Stadium,0,Normal,6 runs,DCH vs KXIP  ·  19 Mar 2010
+187,2010,2010-03-20,AA Jhunjhunwala,RR,Rajasthan Royals,KKR,"Sardar Patel Stadium, Motera",0,Normal,34 runs,RR vs KKR  ·  20 Mar 2010
+188,2010,2010-03-20,JH Kallis,RCB,Royal Challengers Bangalore,MI,Brabourne Stadium,0,Normal,7 wickets,MI vs RCB  ·  20 Mar 2010
+189,2010,2010-03-21,A Symonds,DCH,Deccan Chargers,DC,Barabati Stadium,0,Normal,10 runs,DCH vs DC  ·  21 Mar 2010
+190,2010,2010-03-21,J Theron,KXIP,Kings XI Punjab,CSK,"MA Chidambaram Stadium, Chepauk",0,Tie,Super Over,KXIP vs CSK  ·  21 Mar 2010
+191,2010,2010-03-22,SR Tendulkar,MI,Mumbai Indians,KKR,Brabourne Stadium,0,Normal,7 wickets,KKR vs MI  ·  22 Mar 2010
+192,2010,2010-03-23,RV Uthappa,RCB,Royal Challengers Bangalore,CSK,M Chinnaswamy Stadium,0,Normal,36 runs,RCB vs CSK  ·  23 Mar 2010
+193,2010,2010-03-24,AC Voges,RR,Rajasthan Royals,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,31 runs,RR vs KXIP  ·  24 Mar 2010
+194,2010,2010-03-25,SR Tendulkar,MI,Mumbai Indians,CSK,Brabourne Stadium,0,Normal,5 wickets,CSK vs MI  ·  25 Mar 2010
+197,2010,2010-03-25,KM Jadhav,DC,Delhi Daredevils,RCB,M Chinnaswamy Stadium,0,Normal,17 runs,DC vs RCB  ·  25 Mar 2010
+195,2010,2010-03-26,YK Pathan,RR,Rajasthan Royals,DCH,"Sardar Patel Stadium, Motera",0,Normal,8 wickets,DCH vs RR  ·  26 Mar 2010
+196,2010,2010-03-27,MK Tiwary,KKR,Kolkata Knight Riders,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,39 runs,KKR vs KXIP  ·  27 Mar 2010
+198,2010,2010-03-28,NV Ojha,RR,Rajasthan Royals,CSK,"Sardar Patel Stadium, Motera",0,Normal,17 runs,RR vs CSK  ·  28 Mar 2010
+199,2010,2010-03-28,Harbhajan Singh,MI,Mumbai Indians,DCH,Dr DY Patil Sports Academy,0,Normal,41 runs,MI vs DCH  ·  28 Mar 2010
+200,2010,2010-03-29,DA Warner,DC,Delhi Daredevils,KKR,Feroz Shah Kotla,0,Normal,40 runs,DC vs KKR  ·  29 Mar 2010
+201,2010,2010-03-30,SL Malinga,MI,Mumbai Indians,KXIP,Brabourne Stadium,0,Normal,4 wickets,KXIP vs MI  ·  30 Mar 2010
+202,2010,2010-03-31,M Vijay,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",0,Normal,5 wickets,RCB vs CSK  ·  31 Mar 2010
+203,2010,2010-03-31,KD Karthik,DC,Delhi Daredevils,RR,Feroz Shah Kotla,0,Normal,67 runs,DC vs RR  ·  31 Mar 2010
+204,2010,2010-04-01,SC Ganguly,KKR,Kolkata Knight Riders,DCH,Eden Gardens,0,Normal,24 runs,KKR vs DCH  ·  01 Apr 2010
+205,2010,2010-04-02,KP Pietersen,RCB,Royal Challengers Bangalore,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,KXIP vs RCB  ·  02 Apr 2010
+206,2010,2010-04-03,M Vijay,CSK,Chennai Super Kings,RR,"MA Chidambaram Stadium, Chepauk",0,Normal,23 runs,CSK vs RR  ·  03 Apr 2010
+207,2010,2010-04-03,AT Rayudu,MI,Mumbai Indians,DCH,Brabourne Stadium,0,Normal,63 runs,MI vs DCH  ·  03 Apr 2010
+208,2010,2010-04-04,DPMD Jayawardene,KXIP,Kings XI Punjab,KKR,Eden Gardens,0,Normal,8 wickets,KKR vs KXIP  ·  04 Apr 2010
+209,2010,2010-04-04,PD Collingwood,DC,Delhi Daredevils,RCB,Feroz Shah Kotla,0,Normal,37 runs,DC vs RCB  ·  04 Apr 2010
+210,2010,2010-04-05,SK Warne,RR,Rajasthan Royals,DCH,"Vidarbha Cricket Association Stadium, Jamtha",0,Normal,2 runs,RR vs DCH  ·  05 Apr 2010
+211,2010,2010-04-06,SK Raina,CSK,Chennai Super Kings,MI,"MA Chidambaram Stadium, Chepauk",0,Normal,24 runs,CSK vs MI  ·  06 Apr 2010
+212,2010,2010-04-07,MJ Lumb,RR,Rajasthan Royals,KXIP,Sawai Mansingh Stadium,0,Normal,9 wickets,KXIP vs RR  ·  07 Apr 2010
+213,2010,2010-04-07,SC Ganguly,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,14 runs,KKR vs DC  ·  07 Apr 2010
+214,2010,2010-04-08,TL Suman,DCH,Deccan Chargers,RCB,M Chinnaswamy Stadium,0,Normal,7 wickets,RCB vs DCH  ·  08 Apr 2010
+215,2010,2010-04-09,KC Sangakkara,KXIP,Kings XI Punjab,MI,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,MI vs KXIP  ·  09 Apr 2010
+216,2010,2010-04-10,RJ Harris,DCH,Deccan Chargers,CSK,"Vidarbha Cricket Association Stadium, Jamtha",0,Normal,6 wickets,CSK vs DCH  ·  10 Apr 2010
+217,2010,2010-04-10,R Vinay Kumar,RCB,Royal Challengers Bangalore,KKR,M Chinnaswamy Stadium,0,Normal,7 wickets,KKR vs RCB  ·  10 Apr 2010
+218,2010,2010-04-11,PP Chawla,KXIP,Kings XI Punjab,DC,Feroz Shah Kotla,0,Normal,7 wickets,DC vs KXIP  ·  11 Apr 2010
+219,2010,2010-04-11,SR Tendulkar,MI,Mumbai Indians,RR,Sawai Mansingh Stadium,0,Normal,37 runs,MI vs RR  ·  11 Apr 2010
+220,2010,2010-04-12,Harmeet Singh,DCH,Deccan Chargers,RCB,"Vidarbha Cricket Association Stadium, Jamtha",0,Normal,13 runs,DCH vs RCB  ·  12 Apr 2010
+221,2010,2010-04-13,KA Pollard,MI,Mumbai Indians,DC,Brabourne Stadium,0,Normal,39 runs,MI vs DC  ·  13 Apr 2010
+222,2010,2010-04-13,R Ashwin,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,9 wickets,KKR vs CSK  ·  13 Apr 2010
+223,2010,2010-04-14,KP Pietersen,RCB,Royal Challengers Bangalore,RR,Sawai Mansingh Stadium,0,Normal,5 wickets,RR vs RCB  ·  14 Apr 2010
+224,2010,2010-04-15,G Gambhir,DC,Delhi Daredevils,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,6 wickets,CSK vs DC  ·  15 Apr 2010
+225,2010,2010-04-16,RG Sharma,DCH,Deccan Chargers,KXIP,Himachal Pradesh Cricket Association Stadium,0,Normal,5 wickets,KXIP vs DCH  ·  16 Apr 2010
+226,2010,2010-04-17,R McLaren,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,57 runs,MI vs RCB  ·  17 Apr 2010
+227,2010,2010-04-17,JD Unadkat,KKR,Kolkata Knight Riders,RR,Eden Gardens,0,Normal,8 wickets,RR vs KKR  ·  17 Apr 2010
+228,2010,2010-04-18,MS Dhoni,CSK,Chennai Super Kings,KXIP,Himachal Pradesh Cricket Association Stadium,0,Normal,6 wickets,KXIP vs CSK  ·  18 Apr 2010
+229,2010,2010-04-18,A Symonds,DCH,Deccan Chargers,DC,Feroz Shah Kotla,0,Normal,11 runs,DCH vs DC  ·  18 Apr 2010
+230,2010,2010-04-19,M Kartik,KKR,Kolkata Knight Riders,MI,Eden Gardens,0,Normal,9 wickets,MI vs KKR  ·  19 Apr 2010
+231,2010,2010-04-21,KA Pollard,MI,Mumbai Indians,RCB,Dr DY Patil Sports Academy,0,Normal,35 runs,MI vs RCB  ·  21 Apr 2010
+232,2010,2010-04-22,DE Bollinger,CSK,Chennai Super Kings,DCH,Dr DY Patil Sports Academy,0,Normal,38 runs,CSK vs DCH  ·  22 Apr 2010
+233,2010,2010-04-24,A Kumble,RCB,Royal Challengers Bangalore,DCH,Dr DY Patil Sports Academy,0,Normal,9 wickets,DCH vs RCB  ·  24 Apr 2010
+234,2010,2010-04-25,SK Raina,CSK,Chennai Super Kings,MI,Dr DY Patil Sports Academy,1,Normal,22 runs,CSK vs MI  ·  25 Apr 2010
+235,2011,2011-04-08,S Anirudha,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,2 runs,CSK vs KKR  ·  08 Apr 2011
+236,2011,2011-04-09,SK Trivedi,RR,Rajasthan Royals,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,8 wickets,DCH vs RR  ·  09 Apr 2011
+237,2011,2011-04-09,AB de Villiers,RCB,Royal Challengers Bangalore,KTK,Nehru Stadium,0,Normal,6 wickets,KTK vs RCB  ·  09 Apr 2011
+238,2011,2011-04-10,SL Malinga,MI,Mumbai Indians,DC,Feroz Shah Kotla,0,Normal,8 wickets,DC vs MI  ·  10 Apr 2011
+239,2011,2011-04-10,SB Wagh,PWI,Pune Warriors,KXIP,Dr DY Patil Sports Academy,0,Normal,7 wickets,KXIP vs PWI  ·  10 Apr 2011
+240,2011,2011-04-11,JH Kallis,KKR,Kolkata Knight Riders,DCH,Eden Gardens,0,Normal,9 runs,KKR vs DCH  ·  11 Apr 2011
+241,2011,2011-04-12,SK Warne,RR,Rajasthan Royals,DC,Sawai Mansingh Stadium,0,Normal,6 wickets,DC vs RR  ·  12 Apr 2011
+242,2011,2011-04-12,SR Tendulkar,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,9 wickets,RCB vs MI  ·  12 Apr 2011
+243,2011,2011-04-13,PC Valthaty,KXIP,Kings XI Punjab,CSK,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,CSK vs KXIP  ·  13 Apr 2011
+244,2011,2011-04-13,MD Mishra,PWI,Pune Warriors,KTK,Dr DY Patil Sports Academy,0,Normal,4 wickets,KTK vs PWI  ·  13 Apr 2011
+245,2011,2011-04-14,DW Steyn,DCH,Deccan Chargers,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,33 runs,DCH vs RCB  ·  14 Apr 2011
+246,2011,2011-04-15,G Gambhir,KKR,Kolkata Knight Riders,RR,Sawai Mansingh Stadium,0,Normal,9 wickets,RR vs KKR  ·  15 Apr 2011
+247,2011,2011-04-15,BB McCullum,KTK,Kochi Tuskers Kerala,MI,Wankhede Stadium,0,Normal,8 wickets,MI vs KTK  ·  15 Apr 2011
+248,2011,2011-04-16,MEK Hussey,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",0,Normal,21 runs,CSK vs RCB  ·  16 Apr 2011
+249,2011,2011-04-16,PC Valthaty,KXIP,Kings XI Punjab,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,8 wickets,DCH vs KXIP  ·  16 Apr 2011
+250,2011,2011-04-17,Yuvraj Singh,DC,Delhi Daredevils,PWI,Dr DY Patil Sports Academy,0,Normal,3 wickets,PWI vs DC  ·  17 Apr 2011
+251,2011,2011-04-17,L Balaji,KKR,Kolkata Knight Riders,RR,Eden Gardens,0,Normal,8 wickets,RR vs KKR  ·  17 Apr 2011
+252,2011,2011-04-18,BB McCullum,KTK,Kochi Tuskers Kerala,CSK,Nehru Stadium,0,Normal,7 wickets (D/L),CSK vs KTK  ·  18 Apr 2011
+253,2011,2011-04-19,S Sohal,DCH,Deccan Chargers,DC,Feroz Shah Kotla,0,Normal,16 runs,DCH vs DC  ·  19 Apr 2011
+254,2011,2011-04-20,MM Patel,MI,Mumbai Indians,PWI,Wankhede Stadium,0,Normal,7 wickets,PWI vs MI  ·  20 Apr 2011
+255,2011,2011-04-20,DPMD Jayawardene,KTK,Kochi Tuskers Kerala,KKR,Eden Gardens,0,Normal,6 runs,KTK vs KKR  ·  20 Apr 2011
+256,2011,2011-04-21,SE Marsh,KXIP,Kings XI Punjab,RR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,48 runs,KXIP vs RR  ·  21 Apr 2011
+257,2011,2011-04-22,Harbhajan Singh,MI,Mumbai Indians,CSK,Wankhede Stadium,0,Normal,8 runs,MI vs CSK  ·  22 Apr 2011
+258,2011,2011-04-22,CH Gayle,RCB,Royal Challengers Bangalore,KKR,Eden Gardens,0,Normal,9 wickets,KKR vs RCB  ·  22 Apr 2011
+259,2011,2011-04-23,DA Warner,DC,Delhi Daredevils,KXIP,Feroz Shah Kotla,0,Normal,29 runs,DC vs KXIP  ·  23 Apr 2011
+260,2011,2011-04-24,SL Malinga,MI,Mumbai Indians,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,37 runs,MI vs DCH  ·  24 Apr 2011
+261,2011,2011-04-24,SK Warne,RR,Rajasthan Royals,KTK,Sawai Mansingh Stadium,0,Normal,8 wickets,KTK vs RR  ·  24 Apr 2011
+262,2011,2011-04-25,MEK Hussey,CSK,Chennai Super Kings,PWI,"MA Chidambaram Stadium, Chepauk",0,Normal,25 runs,CSK vs PWI  ·  25 Apr 2011
+263,2011,2011-04-26,V Kohli,RCB,Royal Challengers Bangalore,DC,Feroz Shah Kotla,0,Normal,3 wickets,DC vs RCB  ·  26 Apr 2011
+264,2011,2011-04-27,DE Bollinger,CSK,Chennai Super Kings,PWI,Dr DY Patil Sports Academy,0,Normal,8 wickets,PWI vs CSK  ·  27 Apr 2011
+265,2011,2011-04-27,I Sharma,DCH,Deccan Chargers,KTK,Nehru Stadium,0,Normal,55 runs,DCH vs KTK  ·  27 Apr 2011
+266,2011,2011-04-28,MK Tiwary,KKR,Kolkata Knight Riders,DC,Feroz Shah Kotla,0,Normal,17 runs,KKR vs DC  ·  28 Apr 2011
+267,2011,2011-04-29,J Botha,RR,Rajasthan Royals,MI,Sawai Mansingh Stadium,0,Normal,7 wickets,MI vs RR  ·  29 Apr 2011
+268,2011,2011-04-29,V Kohli,RCB,Royal Challengers Bangalore,PWI,M Chinnaswamy Stadium,0,Normal,26 runs,RCB vs PWI  ·  29 Apr 2011
+269,2011,2011-04-30,V Sehwag,DC,Delhi Daredevils,KTK,Nehru Stadium,0,Normal,38 runs,DC vs KTK  ·  30 Apr 2011
+270,2011,2011-04-30,Iqbal Abdulla,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,8 wickets,KXIP vs KKR  ·  30 Apr 2011
+271,2011,2011-05-01,LRPL Taylor,RR,Rajasthan Royals,PWI,Sawai Mansingh Stadium,0,Normal,6 wickets,PWI vs RR  ·  01 May 2011
+272,2011,2011-05-01,JA Morkel,CSK,Chennai Super Kings,DCH,"MA Chidambaram Stadium, Chepauk",0,Normal,19 runs,CSK vs DCH  ·  01 May 2011
+273,2011,2011-05-02,KA Pollard,MI,Mumbai Indians,KXIP,Wankhede Stadium,0,Normal,23 runs,MI vs KXIP  ·  02 May 2011
+274,2011,2011-05-02,P Parameswaran,KTK,Kochi Tuskers Kerala,DC,Feroz Shah Kotla,0,Normal,7 wickets,DC vs KTK  ·  02 May 2011
+275,2011,2011-05-03,YK Pathan,KKR,Kolkata Knight Riders,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,20 runs,KKR vs DCH  ·  03 May 2011
+276,2011,2011-05-04,MEK Hussey,CSK,Chennai Super Kings,RR,"MA Chidambaram Stadium, Chepauk",0,Normal,8 wickets,RR vs CSK  ·  04 May 2011
+277,2011,2011-05-04,R Sharma,MI,Mumbai Indians,PWI,Dr DY Patil Sports Academy,0,Normal,21 runs,MI vs PWI  ·  04 May 2011
+278,2011,2011-05-05,BJ Hodge,KTK,Kochi Tuskers Kerala,KKR,Nehru Stadium,0,Normal,17 runs,KTK vs KKR  ·  05 May 2011
+279,2011,2011-05-05,V Sehwag,DC,Delhi Daredevils,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,4 wickets,DCH vs DC  ·  05 May 2011
+280,2011,2011-05-06,CH Gayle,RCB,Royal Challengers Bangalore,KXIP,M Chinnaswamy Stadium,0,Normal,85 runs,RCB vs KXIP  ·  06 May 2011
+281,2011,2011-05-07,Iqbal Abdulla,KKR,Kolkata Knight Riders,CSK,Eden Gardens,0,Normal,10 runs (D/L),CSK vs KKR  ·  07 May 2011
+282,2011,2011-05-07,AT Rayudu,MI,Mumbai Indians,DC,Wankhede Stadium,0,Normal,32 runs,MI vs DC  ·  07 May 2011
+283,2011,2011-05-08,CH Gayle,RCB,Royal Challengers Bangalore,KTK,M Chinnaswamy Stadium,0,Normal,9 wickets,KTK vs RCB  ·  08 May 2011
+284,2011,2011-05-08,R Sharma,PWI,Pune Warriors,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,5 wickets,KXIP vs PWI  ·  08 May 2011
+285,2011,2011-05-09,M Vijay,CSK,Chennai Super Kings,RR,Sawai Mansingh Stadium,0,Normal,63 runs,CSK vs RR  ·  09 May 2011
+286,2011,2011-05-10,MR Marsh,PWI,Pune Warriors,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,6 wickets,DCH vs PWI  ·  10 May 2011
+287,2011,2011-05-10,BA Bhatt,KXIP,Kings XI Punjab,MI,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,76 runs,KXIP vs MI  ·  10 May 2011
+288,2011,2011-05-11,S Aravind,RCB,Royal Challengers Bangalore,RR,Sawai Mansingh Stadium,0,Normal,9 wickets,RR vs RCB  ·  11 May 2011
+289,2011,2011-05-12,MS Dhoni,CSK,Chennai Super Kings,DC,"MA Chidambaram Stadium, Chepauk",0,Normal,18 runs,CSK vs DC  ·  12 May 2011
+290,2011,2011-05-13,KD Karthik,KXIP,Kings XI Punjab,KTK,Holkar Cricket Stadium,0,Normal,6 wickets,KTK vs KXIP  ·  13 May 2011
+291,2011,2011-05-14,CH Gayle,RCB,Royal Challengers Bangalore,KKR,M Chinnaswamy Stadium,0,Normal,4 wickets (D/L),KKR vs RCB  ·  14 May 2011
+292,2011,2011-05-14,A Mishra,DCH,Deccan Chargers,MI,Wankhede Stadium,0,Normal,10 runs,DCH vs MI  ·  14 May 2011
+293,2011,2011-05-15,PP Chawla,KXIP,Kings XI Punjab,DC,Himachal Pradesh Cricket Association Stadium,0,Normal,29 runs,KXIP vs DC  ·  15 May 2011
+294,2011,2011-05-15,BJ Hodge,KTK,Kochi Tuskers Kerala,RR,Holkar Cricket Stadium,0,Normal,8 wickets,RR vs KTK  ·  15 May 2011
+295,2011,2011-05-16,A Mishra,DCH,Deccan Chargers,PWI,Dr DY Patil Sports Academy,0,Normal,6 wickets,PWI vs DCH  ·  16 May 2011
+296,2011,2011-05-17,AC Gilchrist,KXIP,Kings XI Punjab,RCB,Himachal Pradesh Cricket Association Stadium,0,Normal,111 runs,KXIP vs RCB  ·  17 May 2011
+297,2011,2011-05-18,WP Saha,CSK,Chennai Super Kings,KTK,"MA Chidambaram Stadium, Chepauk",0,Normal,11 runs,CSK vs KTK  ·  18 May 2011
+298,2011,2011-05-19,YK Pathan,KKR,Kolkata Knight Riders,PWI,Dr DY Patil Sports Academy,0,Normal,7 wickets,PWI vs KKR  ·  19 May 2011
+299,2011,2011-05-20,SR Watson,RR,Rajasthan Royals,MI,Wankhede Stadium,0,Normal,10 wickets,MI vs RR  ·  20 May 2011
+300,2011,2011-05-21,S Dhawan,DCH,Deccan Chargers,KXIP,Himachal Pradesh Cricket Association Stadium,0,Normal,82 runs,DCH vs KXIP  ·  21 May 2011
+302,2011,2011-05-22,CH Gayle,RCB,Royal Challengers Bangalore,CSK,M Chinnaswamy Stadium,0,Normal,8 wickets,CSK vs RCB  ·  22 May 2011
+303,2011,2011-05-22,JEC Franklin,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,5 wickets,KKR vs MI  ·  22 May 2011
+304,2011,2011-05-24,SK Raina,CSK,Chennai Super Kings,RCB,Wankhede Stadium,0,Normal,6 wickets,RCB vs CSK  ·  24 May 2011
+305,2011,2011-05-25,MM Patel,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,4 wickets,KKR vs MI  ·  25 May 2011
+306,2011,2011-05-27,CH Gayle,RCB,Royal Challengers Bangalore,MI,"MA Chidambaram Stadium, Chepauk",0,Normal,43 runs,RCB vs MI  ·  27 May 2011
+307,2011,2011-05-28,M Vijay,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",1,Normal,58 runs,CSK vs RCB  ·  28 May 2011
+308,2012,2012-04-04,RE Levi,MI,Mumbai Indians,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,8 wickets,CSK vs MI  ·  04 Apr 2012
+309,2012,2012-04-05,IK Pathan,DC,Delhi Daredevils,KKR,Eden Gardens,0,Normal,8 wickets,KKR vs DC  ·  05 Apr 2012
+310,2012,2012-04-06,SPD Smith,PWI,Pune Warriors,MI,Wankhede Stadium,0,Normal,28 runs,PWI vs MI  ·  06 Apr 2012
+311,2012,2012-04-06,AM Rahane,RR,Rajasthan Royals,KXIP,Sawai Mansingh Stadium,0,Normal,31 runs,RR vs KXIP  ·  06 Apr 2012
+312,2012,2012-04-07,AB de Villiers,RCB,Royal Challengers Bangalore,DC,M Chinnaswamy Stadium,0,Normal,20 runs,RCB vs DC  ·  07 Apr 2012
+313,2012,2012-04-07,RA Jadeja,CSK,Chennai Super Kings,DCH,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,74 runs,CSK vs DCH  ·  07 Apr 2012
+314,2012,2012-04-08,BJ Hodge,RR,Rajasthan Royals,KKR,Sawai Mansingh Stadium,0,Normal,22 runs,RR vs KKR  ·  08 Apr 2012
+315,2012,2012-04-08,MN Samuels,PWI,Pune Warriors,KXIP,Subrata Roy Sahara Stadium,0,Normal,22 runs,PWI vs KXIP  ·  08 Apr 2012
+316,2012,2012-04-09,RG Sharma,MI,Mumbai Indians,DCH,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,5 wickets,DCH vs MI  ·  09 Apr 2012
+317,2012,2012-04-10,L Balaji,KKR,Kolkata Knight Riders,RCB,M Chinnaswamy Stadium,0,Normal,42 runs,KKR vs RCB  ·  10 Apr 2012
+318,2012,2012-04-10,M Morkel,DC,Delhi Daredevils,CSK,Feroz Shah Kotla,0,Normal,8 wickets,CSK vs DC  ·  10 Apr 2012
+319,2012,2012-04-11,KA Pollard,MI,Mumbai Indians,RR,Wankhede Stadium,0,Normal,27 runs,MI vs RR  ·  11 Apr 2012
+320,2012,2012-04-12,F du Plessis,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",0,Normal,5 wickets,RCB vs CSK  ·  12 Apr 2012
+321,2012,2012-04-12,AD Mascarenhas,KXIP,Kings XI Punjab,PWI,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,PWI vs KXIP  ·  12 Apr 2012
+322,2012,2012-04-13,Shakib Al Hasan,KKR,Kolkata Knight Riders,RR,Eden Gardens,0,Normal,5 wickets,RR vs KKR  ·  13 Apr 2012
+324,2012,2012-04-14,JD Ryder,PWI,Pune Warriors,CSK,Subrata Roy Sahara Stadium,0,Normal,7 wickets,CSK vs PWI  ·  14 Apr 2012
+325,2012,2012-04-15,SP Narine,KXIP,Kings XI Punjab,KKR,Eden Gardens,0,Normal,2 runs,KXIP vs KKR  ·  15 Apr 2012
+326,2012,2012-04-15,AM Rahane,RR,Rajasthan Royals,RCB,M Chinnaswamy Stadium,0,Normal,59 runs,RR vs RCB  ·  15 Apr 2012
+327,2012,2012-04-16,S Nadeem,DC,Delhi Daredevils,MI,Wankhede Stadium,0,Normal,7 wickets,MI vs DC  ·  16 Apr 2012
+328,2012,2012-04-17,BJ Hodge,RR,Rajasthan Royals,DCH,Sawai Mansingh Stadium,0,Normal,5 wickets,DCH vs RR  ·  17 Apr 2012
+329,2012,2012-04-17,CH Gayle,RCB,Royal Challengers Bangalore,PWI,M Chinnaswamy Stadium,0,Normal,6 wickets,PWI vs RCB  ·  17 Apr 2012
+330,2012,2012-04-18,G Gambhir,KKR,Kolkata Knight Riders,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,8 wickets,KXIP vs KKR  ·  18 Apr 2012
+323,2012,2012-04-19,KP Pietersen,DC,Delhi Daredevils,DCH,Feroz Shah Kotla,0,Normal,5 wickets,DCH vs DC  ·  19 Apr 2012
+332,2012,2012-04-19,KMDN Kulasekara,CSK,Chennai Super Kings,PWI,"MA Chidambaram Stadium, Chepauk",0,Normal,13 runs,CSK vs PWI  ·  19 Apr 2012
+333,2012,2012-04-20,CH Gayle,RCB,Royal Challengers Bangalore,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,5 wickets,KXIP vs RCB  ·  20 Apr 2012
+334,2012,2012-04-21,F du Plessis,CSK,Chennai Super Kings,RR,"MA Chidambaram Stadium, Chepauk",0,Normal,7 wickets,RR vs CSK  ·  21 Apr 2012
+335,2012,2012-04-21,SC Ganguly,PWI,Pune Warriors,DC,Feroz Shah Kotla,0,Normal,20 runs,PWI vs DC  ·  21 Apr 2012
+336,2012,2012-04-22,SE Marsh,KXIP,Kings XI Punjab,MI,Wankhede Stadium,0,Normal,6 wickets,MI vs KXIP  ·  22 Apr 2012
+337,2012,2012-04-22,B Lee,KKR,Kolkata Knight Riders,DCH,Barabati Stadium,0,Normal,5 wickets,DCH vs KKR  ·  22 Apr 2012
+338,2012,2012-04-23,AB de Villiers,RCB,Royal Challengers Bangalore,RR,Sawai Mansingh Stadium,0,Normal,46 runs,RCB vs RR  ·  23 Apr 2012
+339,2012,2012-04-24,V Sehwag,DC,Delhi Daredevils,PWI,Subrata Roy Sahara Stadium,0,Normal,8 wickets,PWI vs DC  ·  24 Apr 2012
+340,2012,2012-04-25,AT Rayudu,MI,Mumbai Indians,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,4 wickets,KXIP vs MI  ·  25 Apr 2012
+341,2012,2012-04-26,CL White,DCH,Deccan Chargers,PWI,Subrata Roy Sahara Stadium,0,Normal,18 runs,DCH vs PWI  ·  26 Apr 2012
+342,2012,2012-04-27,V Sehwag,DC,Delhi Daredevils,MI,Feroz Shah Kotla,0,Normal,37 runs,DC vs MI  ·  27 Apr 2012
+343,2012,2012-04-28,Mandeep Singh,KXIP,Kings XI Punjab,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,7 runs,KXIP vs CSK  ·  28 Apr 2012
+344,2012,2012-04-28,G Gambhir,KKR,Kolkata Knight Riders,RCB,Eden Gardens,0,Normal,47 runs,KKR vs RCB  ·  28 Apr 2012
+345,2012,2012-04-29,V Sehwag,DC,Delhi Daredevils,RR,Feroz Shah Kotla,0,Normal,1 run,DC vs RR  ·  29 Apr 2012
+346,2012,2012-04-29,DW Steyn,MI,Mumbai Indians,DCH,Wankhede Stadium,0,Normal,5 wickets,DCH vs MI  ·  29 Apr 2012
+347,2012,2012-04-30,G Gambhir,KKR,Kolkata Knight Riders,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,5 wickets,CSK vs KKR  ·  30 Apr 2012
+348,2012,2012-05-01,KC Sangakkara,DCH,Deccan Chargers,PWI,Barabati Stadium,0,Normal,13 runs,DCH vs PWI  ·  01 May 2012
+349,2012,2012-05-01,P Negi,DC,Delhi Daredevils,RR,Sawai Mansingh Stadium,0,Normal,6 wickets,RR vs DC  ·  01 May 2012
+350,2012,2012-05-02,Azhar Mahmood,KXIP,Kings XI Punjab,RCB,M Chinnaswamy Stadium,0,Normal,4 wickets,RCB vs KXIP  ·  02 May 2012
+351,2012,2012-05-03,SL Malinga,MI,Mumbai Indians,PWI,Subrata Roy Sahara Stadium,0,Normal,1 run,MI vs PWI  ·  03 May 2012
+352,2012,2012-05-04,SK Raina,CSK,Chennai Super Kings,DCH,"MA Chidambaram Stadium, Chepauk",0,Normal,10 runs,CSK vs DCH  ·  04 May 2012
+353,2012,2012-05-05,SP Narine,KKR,Kolkata Knight Riders,PWI,Eden Gardens,0,Normal,7 runs,KKR vs PWI  ·  05 May 2012
+354,2012,2012-05-05,SR Watson,RR,Rajasthan Royals,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,43 runs,RR vs KXIP  ·  05 May 2012
+355,2012,2012-05-06,DR Smith,MI,Mumbai Indians,CSK,Wankhede Stadium,0,Normal,2 wickets,CSK vs MI  ·  06 May 2012
+356,2012,2012-05-06,AB de Villiers,RCB,Royal Challengers Bangalore,DCH,M Chinnaswamy Stadium,0,Normal,5 wickets,DCH vs RCB  ·  06 May 2012
+357,2012,2012-05-07,JH Kallis,KKR,Kolkata Knight Riders,DC,Feroz Shah Kotla,0,Normal,6 wickets,DC vs KKR  ·  07 May 2012
+358,2012,2012-05-08,SR Watson,RR,Rajasthan Royals,PWI,Subrata Roy Sahara Stadium,0,Normal,7 wickets,PWI vs RR  ·  08 May 2012
+359,2012,2012-05-08,Mandeep Singh,KXIP,Kings XI Punjab,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,25 runs,KXIP vs DCH  ·  08 May 2012
+360,2012,2012-05-09,CH Gayle,RCB,Royal Challengers Bangalore,MI,Wankhede Stadium,0,Normal,9 wickets,MI vs RCB  ·  09 May 2012
+331,2012,2012-05-10,DA Warner,DC,Delhi Daredevils,DCH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 wickets,DCH vs DC  ·  10 May 2012
+361,2012,2012-05-10,BW Hilfenhaus,CSK,Chennai Super Kings,RR,Sawai Mansingh Stadium,0,Normal,4 wickets,RR vs CSK  ·  10 May 2012
+362,2012,2012-05-11,CH Gayle,RCB,Royal Challengers Bangalore,PWI,Subrata Roy Sahara Stadium,0,Normal,35 runs,RCB vs PWI  ·  11 May 2012
+363,2012,2012-05-12,RG Sharma,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,27 runs,MI vs KKR  ·  12 May 2012
+364,2012,2012-05-12,BW Hilfenhaus,CSK,Chennai Super Kings,DC,"MA Chidambaram Stadium, Chepauk",0,Normal,9 wickets,DC vs CSK  ·  12 May 2012
+365,2012,2012-05-13,A Chandila,RR,Rajasthan Royals,PWI,Sawai Mansingh Stadium,0,Normal,45 runs,RR vs PWI  ·  13 May 2012
+366,2012,2012-05-13,DJ Hussey,KXIP,Kings XI Punjab,DCH,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,4 wickets,DCH vs KXIP  ·  13 May 2012
+367,2012,2012-05-14,AT Rayudu,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,5 wickets,RCB vs MI  ·  14 May 2012
+368,2012,2012-05-14,MEK Hussey,CSK,Chennai Super Kings,KKR,Eden Gardens,0,Normal,5 wickets,KKR vs CSK  ·  14 May 2012
+369,2012,2012-05-15,UT Yadav,DC,Delhi Daredevils,KXIP,Feroz Shah Kotla,0,Normal,5 wickets,KXIP vs DC  ·  15 May 2012
+370,2012,2012-05-16,SP Narine,KKR,Kolkata Knight Riders,MI,Wankhede Stadium,0,Normal,32 runs,KKR vs MI  ·  16 May 2012
+371,2012,2012-05-17,AC Gilchrist,KXIP,Kings XI Punjab,CSK,Himachal Pradesh Cricket Association Stadium,0,Normal,6 wickets,CSK vs KXIP  ·  17 May 2012
+372,2012,2012-05-17,CH Gayle,RCB,Royal Challengers Bangalore,DC,Feroz Shah Kotla,0,Normal,21 runs,RCB vs DC  ·  17 May 2012
+373,2012,2012-05-18,DW Steyn,DCH,Deccan Chargers,RR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,RR vs DCH  ·  18 May 2012
+374,2012,2012-05-19,UT Yadav,DC,Delhi Daredevils,KXIP,Himachal Pradesh Cricket Association Stadium,0,Normal,6 wickets,KXIP vs DC  ·  19 May 2012
+375,2012,2012-05-19,Shakib Al Hasan,KKR,Kolkata Knight Riders,PWI,Subrata Roy Sahara Stadium,0,Normal,34 runs,KKR vs PWI  ·  19 May 2012
+376,2012,2012-05-20,DW Steyn,DCH,Deccan Chargers,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 runs,DCH vs RCB  ·  20 May 2012
+377,2012,2012-05-20,DR Smith,MI,Mumbai Indians,RR,Sawai Mansingh Stadium,0,Normal,10 wickets,RR vs MI  ·  20 May 2012
+378,2012,2012-05-22,YK Pathan,KKR,Kolkata Knight Riders,DC,Subrata Roy Sahara Stadium,0,Normal,18 runs,KKR vs DC  ·  22 May 2012
+379,2012,2012-05-23,MS Dhoni,CSK,Chennai Super Kings,MI,M Chinnaswamy Stadium,0,Normal,38 runs,CSK vs MI  ·  23 May 2012
+380,2012,2012-05-25,M Vijay,CSK,Chennai Super Kings,DC,"MA Chidambaram Stadium, Chepauk",0,Normal,86 runs,CSK vs DC  ·  25 May 2012
+381,2012,2012-05-27,MS Bisla,KKR,Kolkata Knight Riders,CSK,"MA Chidambaram Stadium, Chepauk",1,Normal,5 wickets,CSK vs KKR  ·  27 May 2012
+382,2013,2013-04-03,SP Narine,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,6 wickets,DC vs KKR  ·  03 Apr 2013
+383,2013,2013-04-04,CH Gayle,RCB,Royal Challengers Bangalore,MI,M Chinnaswamy Stadium,0,Normal,2 runs,RCB vs MI  ·  04 Apr 2013
+384,2013,2013-04-05,A Mishra,SRH,Sunrisers Hyderabad,PWI,"Rajiv Gandhi International Stadium, Uppal",0,Normal,22 runs,SRH vs PWI  ·  05 Apr 2013
+385,2013,2013-04-06,R Dravid,RR,Rajasthan Royals,DC,Feroz Shah Kotla,0,Normal,5 runs,RR vs DC  ·  06 Apr 2013
+386,2013,2013-04-06,KA Pollard,MI,Mumbai Indians,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,9 runs,MI vs CSK  ·  06 Apr 2013
+387,2013,2013-04-07,M Vohra,KXIP,Kings XI Punjab,PWI,Subrata Roy Sahara Stadium,0,Normal,8 wickets,PWI vs KXIP  ·  07 Apr 2013
+388,2013,2013-04-07,GH Vihari,SRH,Sunrisers Hyderabad,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Tie,Super Over,RCB vs SRH  ·  07 Apr 2013
+389,2013,2013-04-08,SK Trivedi,RR,Rajasthan Royals,KKR,Sawai Mansingh Stadium,0,Normal,19 runs,RR vs KKR  ·  08 Apr 2013
+390,2013,2013-04-09,KD Karthik,MI,Mumbai Indians,DC,Wankhede Stadium,0,Normal,44 runs,MI vs DC  ·  09 Apr 2013
+432,2013,2013-04-09,V Kohli,RCB,Royal Challengers Bangalore,SRH,M Chinnaswamy Stadium,0,Normal,7 wickets,SRH vs RCB  ·  09 Apr 2013
+391,2013,2013-04-10,MEK Hussey,CSK,Chennai Super Kings,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,10 wickets,KXIP vs CSK  ·  10 Apr 2013
+392,2013,2013-04-11,CH Gayle,RCB,Royal Challengers Bangalore,KKR,M Chinnaswamy Stadium,0,Normal,8 wickets,KKR vs RCB  ·  11 Apr 2013
+393,2013,2013-04-11,AJ Finch,PWI,Pune Warriors,RR,Subrata Roy Sahara Stadium,0,Normal,7 wickets,RR vs PWI  ·  11 Apr 2013
+394,2013,2013-04-12,A Mishra,SRH,Sunrisers Hyderabad,DC,Feroz Shah Kotla,0,Normal,3 wickets,DC vs SRH  ·  12 Apr 2013
+395,2013,2013-04-13,RG Sharma,MI,Mumbai Indians,PWI,Wankhede Stadium,0,Normal,41 runs,MI vs PWI  ·  13 Apr 2013
+396,2013,2013-04-13,RA Jadeja,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",0,Normal,4 wickets,RCB vs CSK  ·  13 Apr 2013
+397,2013,2013-04-14,G Gambhir,KKR,Kolkata Knight Riders,SRH,Eden Gardens,0,Normal,48 runs,KKR vs SRH  ·  14 Apr 2013
+398,2013,2013-04-14,JP Faulkner,RR,Rajasthan Royals,KXIP,Sawai Mansingh Stadium,0,Normal,6 wickets,KXIP vs RR  ·  14 Apr 2013
+399,2013,2013-04-15,SPD Smith,PWI,Pune Warriors,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,24 runs,PWI vs CSK  ·  15 Apr 2013
+400,2013,2013-04-16,MS Gony,KXIP,Kings XI Punjab,KKR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,4 runs,KXIP vs KKR  ·  16 Apr 2013
+401,2013,2013-04-16,V Kohli,RCB,Royal Challengers Bangalore,DC,M Chinnaswamy Stadium,0,Tie,Super Over,DC vs RCB  ·  16 Apr 2013
+402,2013,2013-04-17,A Mishra,SRH,Sunrisers Hyderabad,PWI,Subrata Roy Sahara Stadium,0,Normal,11 runs,SRH vs PWI  ·  17 Apr 2013
+403,2013,2013-04-17,AM Rahane,RR,Rajasthan Royals,MI,Sawai Mansingh Stadium,0,Normal,87 runs,RR vs MI  ·  17 Apr 2013
+404,2013,2013-04-18,MEK Hussey,CSK,Chennai Super Kings,DC,Feroz Shah Kotla,0,Normal,86 runs,CSK vs DC  ·  18 Apr 2013
+405,2013,2013-04-19,GH Vihari,SRH,Sunrisers Hyderabad,KXIP,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,KXIP vs SRH  ·  19 Apr 2013
+406,2013,2013-04-20,RA Jadeja,CSK,Chennai Super Kings,KKR,Eden Gardens,0,Normal,4 wickets,KKR vs CSK  ·  20 Apr 2013
+407,2013,2013-04-20,R Vinay Kumar,RCB,Royal Challengers Bangalore,RR,M Chinnaswamy Stadium,0,Normal,7 wickets,RR vs RCB  ·  20 Apr 2013
+408,2013,2013-04-21,V Sehwag,DC,Delhi Daredevils,MI,Feroz Shah Kotla,0,Normal,9 wickets,MI vs DC  ·  21 Apr 2013
+409,2013,2013-04-21,DA Miller,KXIP,Kings XI Punjab,PWI,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,PWI vs KXIP  ·  21 Apr 2013
+410,2013,2013-04-22,MEK Hussey,CSK,Chennai Super Kings,RR,"MA Chidambaram Stadium, Chepauk",0,Normal,5 wickets,RR vs CSK  ·  22 Apr 2013
+411,2013,2013-04-23,CH Gayle,RCB,Royal Challengers Bangalore,PWI,M Chinnaswamy Stadium,0,Normal,130 runs,RCB vs PWI  ·  23 Apr 2013
+443,2013,2013-04-23,Harmeet Singh,KXIP,Kings XI Punjab,DC,Feroz Shah Kotla,0,Normal,5 wickets,DC vs KXIP  ·  23 Apr 2013
+413,2013,2013-04-24,DR Smith,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,5 wickets,KKR vs MI  ·  24 Apr 2013
+414,2013,2013-04-25,MS Dhoni,CSK,Chennai Super Kings,SRH,"MA Chidambaram Stadium, Chepauk",0,Normal,5 wickets,SRH vs CSK  ·  25 Apr 2013
+415,2013,2013-04-26,JH Kallis,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,6 wickets,KXIP vs KKR  ·  26 Apr 2013
+416,2013,2013-04-27,JP Faulkner,RR,Rajasthan Royals,SRH,Sawai Mansingh Stadium,0,Normal,8 wickets,SRH vs RR  ·  27 Apr 2013
+417,2013,2013-04-27,DR Smith,MI,Mumbai Indians,RCB,Wankhede Stadium,0,Normal,58 runs,MI vs RCB  ·  27 Apr 2013
+418,2013,2013-04-28,MEK Hussey,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,14 runs,CSK vs KKR  ·  28 Apr 2013
+419,2013,2013-04-28,DA Warner,DC,Delhi Daredevils,PWI,Shaheed Veer Narayan Singh International Stadium,0,Normal,15 runs,DC vs PWI  ·  28 Apr 2013
+420,2013,2013-04-29,SV Samson,RR,Rajasthan Royals,RCB,Sawai Mansingh Stadium,0,Normal,4 wickets,RCB vs RR  ·  29 Apr 2013
+421,2013,2013-04-29,RG Sharma,MI,Mumbai Indians,KXIP,Wankhede Stadium,0,Normal,4 runs,MI vs KXIP  ·  29 Apr 2013
+422,2013,2013-04-30,MS Dhoni,CSK,Chennai Super Kings,PWI,Subrata Roy Sahara Stadium,0,Normal,37 runs,CSK vs PWI  ·  30 Apr 2013
+423,2013,2013-05-01,I Sharma,SRH,Sunrisers Hyderabad,MI,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,MI vs SRH  ·  01 May 2013
+424,2013,2013-05-01,DA Warner,DC,Delhi Daredevils,KKR,Shaheed Veer Narayan Singh International Stadium,0,Normal,7 wickets,KKR vs DC  ·  01 May 2013
+425,2013,2013-05-02,SK Raina,CSK,Chennai Super Kings,KXIP,"MA Chidambaram Stadium, Chepauk",0,Normal,15 runs,CSK vs KXIP  ·  02 May 2013
+426,2013,2013-05-02,AB de Villiers,RCB,Royal Challengers Bangalore,PWI,Subrata Roy Sahara Stadium,0,Normal,17 runs,RCB vs PWI  ·  02 May 2013
+427,2013,2013-05-03,YK Pathan,KKR,Kolkata Knight Riders,RR,Eden Gardens,0,Normal,8 wickets,RR vs KKR  ·  03 May 2013
+428,2013,2013-05-04,DJG Sammy,SRH,Sunrisers Hyderabad,DC,"Rajiv Gandhi International Stadium, Uppal",0,Normal,6 wickets,DC vs SRH  ·  04 May 2013
+430,2013,2013-05-05,MG Johnson,MI,Mumbai Indians,CSK,Wankhede Stadium,0,Normal,60 runs,MI vs CSK  ·  05 May 2013
+431,2013,2013-05-05,AM Rahane,RR,Rajasthan Royals,PWI,Sawai Mansingh Stadium,0,Normal,5 wickets,PWI vs RR  ·  05 May 2013
+448,2013,2013-05-06,DA Miller,KXIP,Kings XI Punjab,RCB,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,RCB vs KXIP  ·  06 May 2013
+433,2013,2013-05-07,AM Rahane,RR,Rajasthan Royals,DC,Sawai Mansingh Stadium,0,Normal,9 wickets,DC vs RR  ·  07 May 2013
+434,2013,2013-05-07,SR Tendulkar,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,65 runs,MI vs KKR  ·  07 May 2013
+435,2013,2013-05-08,SK Raina,CSK,Chennai Super Kings,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,77 runs,CSK vs SRH  ·  08 May 2013
+436,2013,2013-05-09,KK Cooper,RR,Rajasthan Royals,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,8 wickets,KXIP vs RR  ·  09 May 2013
+437,2013,2013-05-09,G Gambhir,KKR,Kolkata Knight Riders,PWI,Subrata Roy Sahara Stadium,0,Normal,46 runs,KKR vs PWI  ·  09 May 2013
+438,2013,2013-05-10,JD Unadkat,RCB,Royal Challengers Bangalore,DC,Feroz Shah Kotla,0,Normal,4 runs,RCB vs DC  ·  10 May 2013
+439,2013,2013-05-11,MG Johnson,MI,Mumbai Indians,PWI,Subrata Roy Sahara Stadium,0,Normal,5 wickets,PWI vs MI  ·  11 May 2013
+440,2013,2013-05-11,PA Patel,SRH,Sunrisers Hyderabad,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,30 runs,SRH vs KXIP  ·  11 May 2013
+441,2013,2013-05-12,JH Kallis,KKR,Kolkata Knight Riders,RCB,JSCA International Stadium Complex,0,Normal,5 wickets,RCB vs KKR  ·  12 May 2013
+442,2013,2013-05-12,SR Watson,RR,Rajasthan Royals,CSK,Sawai Mansingh Stadium,0,Normal,5 wickets,CSK vs RR  ·  12 May 2013
+444,2013,2013-05-13,KA Pollard,MI,Mumbai Indians,SRH,Wankhede Stadium,0,Normal,7 wickets,SRH vs MI  ·  13 May 2013
+429,2013,2013-05-14,AC Gilchrist,KXIP,Kings XI Punjab,RCB,M Chinnaswamy Stadium,0,Normal,7 wickets,RCB vs KXIP  ·  14 May 2013
+446,2013,2013-05-14,MS Dhoni,CSK,Chennai Super Kings,DC,"MA Chidambaram Stadium, Chepauk",0,Normal,33 runs,CSK vs DC  ·  14 May 2013
+445,2013,2013-05-15,MK Pandey,PWI,Pune Warriors,KKR,JSCA International Stadium Complex,0,Normal,7 runs,PWI vs KKR  ·  15 May 2013
+447,2013,2013-05-15,AP Tare,MI,Mumbai Indians,RR,Wankhede Stadium,0,Normal,14 runs,MI vs RR  ·  15 May 2013
+412,2013,2013-05-16,DA Miller,KXIP,Kings XI Punjab,DC,Himachal Pradesh Cricket Association Stadium,0,Normal,7 runs,KXIP vs DC  ·  16 May 2013
+449,2013,2013-05-17,A Mishra,SRH,Sunrisers Hyderabad,RR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,23 runs,SRH vs RR  ·  17 May 2013
+450,2013,2013-05-18,Azhar Mahmood,KXIP,Kings XI Punjab,MI,Himachal Pradesh Cricket Association Stadium,0,Normal,50 runs,KXIP vs MI  ·  18 May 2013
+452,2013,2013-05-18,V Kohli,RCB,Royal Challengers Bangalore,CSK,M Chinnaswamy Stadium,0,Normal,24 runs,RCB vs CSK  ·  18 May 2013
+451,2013,2013-05-19,LJ Wright,PWI,Pune Warriors,DC,Subrata Roy Sahara Stadium,0,Normal,38 runs,PWI vs DC  ·  19 May 2013
+453,2013,2013-05-19,PA Patel,SRH,Sunrisers Hyderabad,KKR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,KKR vs SRH  ·  19 May 2013
+454,2013,2013-05-21,MEK Hussey,CSK,Chennai Super Kings,MI,Feroz Shah Kotla,0,Normal,48 runs,CSK vs MI  ·  21 May 2013
+455,2013,2013-05-22,BJ Hodge,RR,Rajasthan Royals,SRH,Feroz Shah Kotla,0,Normal,4 wickets,SRH vs RR  ·  22 May 2013
+456,2013,2013-05-24,Harbhajan Singh,MI,Mumbai Indians,RR,Eden Gardens,0,Normal,4 wickets,RR vs MI  ·  24 May 2013
+457,2013,2013-05-26,KA Pollard,MI,Mumbai Indians,CSK,Eden Gardens,1,Normal,23 runs,MI vs CSK  ·  26 May 2013
+458,2014,2014-04-16,JH Kallis,KKR,Kolkata Knight Riders,MI,Sheikh Zayed Stadium,0,Normal,41 runs,KKR vs MI  ·  16 Apr 2014
+459,2014,2014-04-17,YS Chahal,RCB,Royal Challengers Bangalore,DC,Sharjah Cricket Stadium,0,Normal,8 wickets,DC vs RCB  ·  17 Apr 2014
+460,2014,2014-04-18,GJ Maxwell,KXIP,Kings XI Punjab,CSK,Sheikh Zayed Stadium,0,Normal,6 wickets,CSK vs KXIP  ·  18 Apr 2014
+461,2014,2014-04-18,AM Rahane,RR,Rajasthan Royals,SRH,Sheikh Zayed Stadium,0,Normal,4 wickets,SRH vs RR  ·  18 Apr 2014
+462,2014,2014-04-19,PA Patel,RCB,Royal Challengers Bangalore,MI,Dubai International Cricket Stadium,0,Normal,7 wickets,MI vs RCB  ·  19 Apr 2014
+463,2014,2014-04-19,JP Duminy,DC,Delhi Daredevils,KKR,Dubai International Cricket Stadium,0,Normal,4 wickets,KKR vs DC  ·  19 Apr 2014
+464,2014,2014-04-20,GJ Maxwell,KXIP,Kings XI Punjab,RR,Sharjah Cricket Stadium,0,Normal,7 wickets,RR vs KXIP  ·  20 Apr 2014
+465,2014,2014-04-21,SK Raina,CSK,Chennai Super Kings,DC,Sheikh Zayed Stadium,0,Normal,93 runs,CSK vs DC  ·  21 Apr 2014
+466,2014,2014-04-22,GJ Maxwell,KXIP,Kings XI Punjab,SRH,Sharjah Cricket Stadium,0,Normal,72 runs,KXIP vs SRH  ·  22 Apr 2014
+467,2014,2014-04-23,RA Jadeja,CSK,Chennai Super Kings,RR,Dubai International Cricket Stadium,0,Normal,7 runs,CSK vs RR  ·  23 Apr 2014
+468,2014,2014-04-24,CA Lynn,KKR,Kolkata Knight Riders,RCB,Sharjah Cricket Stadium,0,Normal,2 runs,KKR vs RCB  ·  24 Apr 2014
+469,2014,2014-04-25,AJ Finch,SRH,Sunrisers Hyderabad,DC,Dubai International Cricket Stadium,0,Normal,4 runs,SRH vs DC  ·  25 Apr 2014
+470,2014,2014-04-25,MM Sharma,CSK,Chennai Super Kings,MI,Dubai International Cricket Stadium,0,Normal,7 wickets,MI vs CSK  ·  25 Apr 2014
+471,2014,2014-04-26,PV Tambe,RR,Rajasthan Royals,RCB,Sheikh Zayed Stadium,0,Normal,6 wickets,RCB vs RR  ·  26 Apr 2014
+472,2014,2014-04-26,Sandeep Sharma,KXIP,Kings XI Punjab,KKR,Sheikh Zayed Stadium,0,Normal,23 runs,KXIP vs KKR  ·  26 Apr 2014
+473,2014,2014-04-27,M Vijay,DC,Delhi Daredevils,MI,Sharjah Cricket Stadium,0,Normal,6 wickets,MI vs DC  ·  27 Apr 2014
+474,2014,2014-04-27,DR Smith,CSK,Chennai Super Kings,SRH,Sharjah Cricket Stadium,0,Normal,5 wickets,SRH vs CSK  ·  27 Apr 2014
+475,2014,2014-04-28,Sandeep Sharma,KXIP,Kings XI Punjab,RCB,Dubai International Cricket Stadium,0,Normal,5 wickets,RCB vs KXIP  ·  28 Apr 2014
+476,2014,2014-04-29,JP Faulkner,RR,Rajasthan Royals,KKR,Sheikh Zayed Stadium,0,Tie,Super Over,RR vs KKR  ·  29 Apr 2014
+477,2014,2014-04-30,B Kumar,SRH,Sunrisers Hyderabad,MI,Dubai International Cricket Stadium,0,Normal,15 runs,SRH vs MI  ·  30 Apr 2014
+478,2014,2014-05-02,RA Jadeja,CSK,Chennai Super Kings,KKR,JSCA International Stadium Complex,0,Normal,34 runs,CSK vs KKR  ·  02 May 2014
+479,2014,2014-05-03,CJ Anderson,MI,Mumbai Indians,KXIP,Wankhede Stadium,0,Normal,5 wickets,KXIP vs MI  ·  03 May 2014
+480,2014,2014-05-03,KK Nair,RR,Rajasthan Royals,DC,Feroz Shah Kotla,0,Normal,7 wickets,DC vs RR  ·  03 May 2014
+481,2014,2014-05-04,AB de Villiers,RCB,Royal Challengers Bangalore,SRH,M Chinnaswamy Stadium,0,Normal,4 wickets,SRH vs RCB  ·  04 May 2014
+482,2014,2014-05-05,PV Tambe,RR,Rajasthan Royals,KKR,"Sardar Patel Stadium, Motera",0,Normal,10 runs,RR vs KKR  ·  05 May 2014
+483,2014,2014-05-05,DR Smith,CSK,Chennai Super Kings,DC,Feroz Shah Kotla,0,Normal,8 wickets,DC vs CSK  ·  05 May 2014
+484,2014,2014-05-06,RG Sharma,MI,Mumbai Indians,RCB,Wankhede Stadium,0,Normal,19 runs,MI vs RCB  ·  06 May 2014
+485,2014,2014-05-07,G Gambhir,KKR,Kolkata Knight Riders,DC,Feroz Shah Kotla,0,Normal,8 wickets,DC vs KKR  ·  07 May 2014
+486,2014,2014-05-07,GJ Maxwell,KXIP,Kings XI Punjab,CSK,Barabati Stadium,0,Normal,44 runs,KXIP vs CSK  ·  07 May 2014
+487,2014,2014-05-08,B Kumar,SRH,Sunrisers Hyderabad,RR,"Sardar Patel Stadium, Motera",0,Normal,32 runs,SRH vs RR  ·  08 May 2014
+488,2014,2014-05-09,Sandeep Sharma,KXIP,Kings XI Punjab,RCB,M Chinnaswamy Stadium,0,Normal,32 runs,KXIP vs RCB  ·  09 May 2014
+489,2014,2014-05-10,DW Steyn,SRH,Sunrisers Hyderabad,DC,Feroz Shah Kotla,0,Normal,8 wickets (D/L),DC vs SRH  ·  10 May 2014
+490,2014,2014-05-10,DR Smith,CSK,Chennai Super Kings,MI,Wankhede Stadium,0,Normal,4 wickets,MI vs CSK  ·  10 May 2014
+491,2014,2014-05-11,G Gambhir,KKR,Kolkata Knight Riders,KXIP,Barabati Stadium,0,Normal,9 wickets,KXIP vs KKR  ·  11 May 2014
+492,2014,2014-05-11,JP Faulkner,RR,Rajasthan Royals,RCB,M Chinnaswamy Stadium,0,Normal,5 wickets,RCB vs RR  ·  11 May 2014
+493,2014,2014-05-12,AT Rayudu,MI,Mumbai Indians,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,SRH vs MI  ·  12 May 2014
+494,2014,2014-05-13,RA Jadeja,CSK,Chennai Super Kings,RR,JSCA International Stadium Complex,0,Normal,5 wickets,RR vs CSK  ·  13 May 2014
+495,2014,2014-05-13,Yuvraj Singh,RCB,Royal Challengers Bangalore,DC,M Chinnaswamy Stadium,0,Normal,16 runs,RCB vs DC  ·  13 May 2014
+496,2014,2014-05-14,WP Saha,KXIP,Kings XI Punjab,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,6 wickets,SRH vs KXIP  ·  14 May 2014
+497,2014,2014-05-14,RV Uthappa,KKR,Kolkata Knight Riders,MI,Barabati Stadium,0,Normal,6 wickets,MI vs KKR  ·  14 May 2014
+498,2014,2014-05-15,AM Rahane,RR,Rajasthan Royals,DC,"Sardar Patel Stadium, Motera",0,Normal,62 runs,RR vs DC  ·  15 May 2014
+499,2014,2014-05-18,AB de Villiers,RCB,Royal Challengers Bangalore,CSK,JSCA International Stadium Complex,0,Normal,5 wickets,CSK vs RCB  ·  18 May 2014
+500,2014,2014-05-18,UT Yadav,KKR,Kolkata Knight Riders,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,SRH vs KKR  ·  18 May 2014
+501,2014,2014-05-19,MEK Hussey,MI,Mumbai Indians,RR,"Sardar Patel Stadium, Motera",0,Normal,25 runs,MI vs RR  ·  19 May 2014
+502,2014,2014-05-19,AR Patel,KXIP,Kings XI Punjab,DC,Feroz Shah Kotla,0,Normal,4 wickets,DC vs KXIP  ·  19 May 2014
+503,2014,2014-05-20,DA Warner,SRH,Sunrisers Hyderabad,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,RCB vs SRH  ·  20 May 2014
+504,2014,2014-05-20,RV Uthappa,KKR,Kolkata Knight Riders,CSK,Eden Gardens,0,Normal,8 wickets,CSK vs KKR  ·  20 May 2014
+505,2014,2014-05-21,LMP Simmons,MI,Mumbai Indians,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,KXIP vs MI  ·  21 May 2014
+506,2014,2014-05-22,RV Uthappa,KKR,Kolkata Knight Riders,RCB,Eden Gardens,0,Normal,30 runs,KKR vs RCB  ·  22 May 2014
+507,2014,2014-05-22,DA Warner,SRH,Sunrisers Hyderabad,CSK,JSCA International Stadium Complex,0,Normal,6 wickets,CSK vs SRH  ·  22 May 2014
+508,2014,2014-05-23,MEK Hussey,MI,Mumbai Indians,DC,Wankhede Stadium,0,Normal,15 runs,MI vs DC  ·  23 May 2014
+509,2014,2014-05-23,SE Marsh,KXIP,Kings XI Punjab,RR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,16 runs,KXIP vs RR  ·  23 May 2014
+510,2014,2014-05-24,MS Dhoni,CSK,Chennai Super Kings,RCB,M Chinnaswamy Stadium,0,Normal,8 wickets,RCB vs CSK  ·  24 May 2014
+511,2014,2014-05-24,YK Pathan,KKR,Kolkata Knight Riders,SRH,Eden Gardens,0,Normal,4 wickets,SRH vs KKR  ·  24 May 2014
+512,2014,2014-05-25,M Vohra,KXIP,Kings XI Punjab,DC,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,DC vs KXIP  ·  25 May 2014
+513,2014,2014-05-25,CJ Anderson,MI,Mumbai Indians,RR,Wankhede Stadium,0,Normal,5 wickets,RR vs MI  ·  25 May 2014
+514,2014,2014-05-27,UT Yadav,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,28 runs,KKR vs KXIP  ·  27 May 2014
+515,2014,2014-05-28,SK Raina,CSK,Chennai Super Kings,MI,Brabourne Stadium,0,Normal,7 wickets,MI vs CSK  ·  28 May 2014
+516,2014,2014-05-30,V Sehwag,KXIP,Kings XI Punjab,CSK,Wankhede Stadium,0,Normal,24 runs,KXIP vs CSK  ·  30 May 2014
+517,2014,2014-06-01,MK Pandey,KKR,Kolkata Knight Riders,KXIP,M Chinnaswamy Stadium,1,Normal,3 wickets,KXIP vs KKR  ·  01 Jun 2014
+518,2015,2015-04-08,M Morkel,KKR,Kolkata Knight Riders,MI,Eden Gardens,0,Normal,7 wickets,MI vs KKR  ·  08 Apr 2015
+519,2015,2015-04-09,A Nehra,CSK,Chennai Super Kings,DC,"MA Chidambaram Stadium, Chepauk",0,Normal,1 run,CSK vs DC  ·  09 Apr 2015
+520,2015,2015-04-10,JP Faulkner,RR,Rajasthan Royals,KXIP,Maharashtra Cricket Association Stadium,0,Normal,26 runs,RR vs KXIP  ·  10 Apr 2015
+521,2015,2015-04-11,BB McCullum,CSK,Chennai Super Kings,SRH,"MA Chidambaram Stadium, Chepauk",0,Normal,45 runs,CSK vs SRH  ·  11 Apr 2015
+522,2015,2015-04-11,CH Gayle,RCB,Royal Challengers Bangalore,KKR,Eden Gardens,0,Normal,3 wickets,KKR vs RCB  ·  11 Apr 2015
+523,2015,2015-04-12,DJ Hooda,RR,Rajasthan Royals,DC,Feroz Shah Kotla,0,Normal,3 wickets,DC vs RR  ·  12 Apr 2015
+524,2015,2015-04-12,GJ Bailey,KXIP,Kings XI Punjab,MI,Wankhede Stadium,0,Normal,18 runs,KXIP vs MI  ·  12 Apr 2015
+525,2015,2015-04-13,DA Warner,SRH,Sunrisers Hyderabad,RCB,M Chinnaswamy Stadium,0,Normal,8 wickets,RCB vs SRH  ·  13 Apr 2015
+526,2015,2015-04-14,SPD Smith,RR,Rajasthan Royals,MI,"Sardar Patel Stadium, Motera",0,Normal,7 wickets,MI vs RR  ·  14 Apr 2015
+528,2015,2015-04-15,MA Agarwal,DC,Delhi Daredevils,KXIP,Maharashtra Cricket Association Stadium,0,Normal,5 wickets,KXIP vs DC  ·  15 Apr 2015
+529,2015,2015-04-16,AM Rahane,RR,Rajasthan Royals,SRH,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,6 wickets,SRH vs RR  ·  16 Apr 2015
+530,2015,2015-04-17,A Nehra,CSK,Chennai Super Kings,MI,Wankhede Stadium,0,Normal,6 wickets,MI vs CSK  ·  17 Apr 2015
+531,2015,2015-04-18,JP Duminy,DC,Delhi Daredevils,SRH,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,4 runs,DC vs SRH  ·  18 Apr 2015
+532,2015,2015-04-18,AD Russell,KKR,Kolkata Knight Riders,KXIP,Maharashtra Cricket Association Stadium,0,Normal,4 wickets,KXIP vs KKR  ·  18 Apr 2015
+533,2015,2015-04-19,AM Rahane,RR,Rajasthan Royals,CSK,"Sardar Patel Stadium, Motera",0,Normal,8 wickets,CSK vs RR  ·  19 Apr 2015
+534,2015,2015-04-19,Harbhajan Singh,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,18 runs,MI vs RCB  ·  19 Apr 2015
+535,2015,2015-04-20,UT Yadav,KKR,Kolkata Knight Riders,DC,Feroz Shah Kotla,0,Normal,6 wickets,DC vs KKR  ·  20 Apr 2015
+536,2015,2015-04-21,SE Marsh,KXIP,Kings XI Punjab,RR,"Sardar Patel Stadium, Motera",0,Tie,Super Over,RR vs KXIP  ·  21 Apr 2015
+537,2015,2015-04-22,DA Warner,SRH,Sunrisers Hyderabad,KKR,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,16 runs (D/L),SRH vs KKR  ·  22 Apr 2015
+538,2015,2015-04-22,SK Raina,CSK,Chennai Super Kings,RCB,M Chinnaswamy Stadium,0,Normal,27 runs,CSK vs RCB  ·  22 Apr 2015
+539,2015,2015-04-23,SS Iyer,DC,Delhi Daredevils,MI,Feroz Shah Kotla,0,Normal,37 runs,DC vs MI  ·  23 Apr 2015
+540,2015,2015-04-24,MA Starc,RCB,Royal Challengers Bangalore,RR,"Sardar Patel Stadium, Motera",0,Normal,9 wickets,RR vs RCB  ·  24 Apr 2015
+541,2015,2015-04-25,SL Malinga,MI,Mumbai Indians,SRH,Wankhede Stadium,0,Normal,20 runs,MI vs SRH  ·  25 Apr 2015
+542,2015,2015-04-25,BB McCullum,CSK,Chennai Super Kings,KXIP,"MA Chidambaram Stadium, Chepauk",0,Normal,97 runs,CSK vs KXIP  ·  25 Apr 2015
+543,2015,2015-04-26,VR Aaron,RCB,Royal Challengers Bangalore,DC,Feroz Shah Kotla,0,Normal,10 wickets,DC vs RCB  ·  26 Apr 2015
+544,2015,2015-04-27,TA Boult,SRH,Sunrisers Hyderabad,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,20 runs,SRH vs KXIP  ·  27 Apr 2015
+547,2015,2015-04-28,DJ Bravo,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,2 runs,CSK vs KKR  ·  28 Apr 2015
+527,2015,2015-04-30,AD Russell,KKR,Kolkata Knight Riders,CSK,Eden Gardens,0,Normal,7 wickets,CSK vs KKR  ·  30 Apr 2015
+548,2015,2015-05-01,NM Coulter-Nile,DC,Delhi Daredevils,KXIP,Feroz Shah Kotla,0,Normal,9 wickets,KXIP vs DC  ·  01 May 2015
+549,2015,2015-05-01,AT Rayudu,MI,Mumbai Indians,RR,Wankhede Stadium,0,Normal,8 runs,MI vs RR  ·  01 May 2015
+550,2015,2015-05-02,Mandeep Singh,RCB,Royal Challengers Bangalore,KKR,M Chinnaswamy Stadium,0,Normal,7 wickets,KKR vs RCB  ·  02 May 2015
+551,2015,2015-05-02,DA Warner,SRH,Sunrisers Hyderabad,CSK,"Rajiv Gandhi International Stadium, Uppal",0,Normal,22 runs,SRH vs CSK  ·  02 May 2015
+552,2015,2015-05-03,LMP Simmons,MI,Mumbai Indians,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,23 runs,MI vs KXIP  ·  03 May 2015
+553,2015,2015-05-03,AM Rahane,RR,Rajasthan Royals,DC,Brabourne Stadium,0,Normal,14 runs,RR vs DC  ·  03 May 2015
+554,2015,2015-05-04,SK Raina,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",0,Normal,24 runs,CSK vs RCB  ·  04 May 2015
+555,2015,2015-05-04,UT Yadav,KKR,Kolkata Knight Riders,SRH,Eden Gardens,0,Normal,35 runs,KKR vs SRH  ·  04 May 2015
+556,2015,2015-05-05,Harbhajan Singh,MI,Mumbai Indians,DC,Wankhede Stadium,0,Normal,5 wickets,DC vs MI  ·  05 May 2015
+557,2015,2015-05-06,CH Gayle,RCB,Royal Challengers Bangalore,KXIP,M Chinnaswamy Stadium,0,Normal,138 runs,RCB vs KXIP  ·  06 May 2015
+545,2015,2015-05-07,PP Chawla,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,13 runs,KKR vs DC  ·  07 May 2015
+558,2015,2015-05-07,EJG Morgan,SRH,Sunrisers Hyderabad,RR,Brabourne Stadium,0,Normal,7 runs,SRH vs RR  ·  07 May 2015
+559,2015,2015-05-08,HH Pandya,MI,Mumbai Indians,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,6 wickets,CSK vs MI  ·  08 May 2015
+560,2015,2015-05-09,AD Russell,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,1 wicket,KXIP vs KKR  ·  09 May 2015
+561,2015,2015-05-09,MC Henriques,SRH,Sunrisers Hyderabad,DC,Shaheed Veer Narayan Singh International Stadium,0,Normal,6 runs,SRH vs DC  ·  09 May 2015
+562,2015,2015-05-10,AB de Villiers,RCB,Royal Challengers Bangalore,MI,Wankhede Stadium,0,Normal,39 runs,RCB vs MI  ·  10 May 2015
+563,2015,2015-05-10,RA Jadeja,CSK,Chennai Super Kings,RR,"MA Chidambaram Stadium, Chepauk",0,Normal,12 runs,CSK vs RR  ·  10 May 2015
+564,2015,2015-05-11,DA Warner,SRH,Sunrisers Hyderabad,KXIP,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 runs,SRH vs KXIP  ·  11 May 2015
+565,2015,2015-05-12,Z Khan,DC,Delhi Daredevils,CSK,Shaheed Veer Narayan Singh International Stadium,0,Normal,6 wickets,CSK vs DC  ·  12 May 2015
+566,2015,2015-05-13,AR Patel,KXIP,Kings XI Punjab,RCB,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,22 runs,KXIP vs RCB  ·  13 May 2015
+567,2015,2015-05-14,HH Pandya,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,5 runs,MI vs KKR  ·  14 May 2015
+568,2015,2015-05-15,V Kohli,RCB,Royal Challengers Bangalore,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,6 wickets (D/L),SRH vs RCB  ·  15 May 2015
+569,2015,2015-05-16,P Negi,CSK,Chennai Super Kings,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,KXIP vs CSK  ·  16 May 2015
+570,2015,2015-05-16,SR Watson,RR,Rajasthan Royals,KKR,Brabourne Stadium,0,Normal,9 runs,RR vs KKR  ·  16 May 2015
+572,2015,2015-05-17,MJ McClenaghan,MI,Mumbai Indians,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 wickets,SRH vs MI  ·  17 May 2015
+573,2015,2015-05-19,KA Pollard,MI,Mumbai Indians,CSK,Wankhede Stadium,0,Normal,25 runs,MI vs CSK  ·  19 May 2015
+574,2015,2015-05-20,AB de Villiers,RCB,Royal Challengers Bangalore,RR,Maharashtra Cricket Association Stadium,0,Normal,71 runs,RCB vs RR  ·  20 May 2015
+575,2015,2015-05-22,A Nehra,CSK,Chennai Super Kings,RCB,JSCA International Stadium Complex,0,Normal,3 wickets,RCB vs CSK  ·  22 May 2015
+576,2015,2015-05-24,RG Sharma,MI,Mumbai Indians,CSK,Eden Gardens,1,Normal,41 runs,MI vs CSK  ·  24 May 2015
+577,2016,2016-04-09,AM Rahane,RPS,Rising Pune Supergiants,MI,Wankhede Stadium,0,Normal,9 wickets,MI vs RPS  ·  09 Apr 2016
+578,2016,2016-04-10,AD Russell,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,9 wickets,DC vs KKR  ·  10 Apr 2016
+579,2016,2016-04-11,AJ Finch,GL,Gujarat Lions,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,5 wickets,KXIP vs GL  ·  11 Apr 2016
+580,2016,2016-04-12,AB de Villiers,RCB,Royal Challengers Bangalore,SRH,M Chinnaswamy Stadium,0,Normal,45 runs,RCB vs SRH  ·  12 Apr 2016
+581,2016,2016-04-13,RG Sharma,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,6 wickets,KKR vs MI  ·  13 Apr 2016
+582,2016,2016-04-14,AJ Finch,GL,Gujarat Lions,RPS,Saurashtra Cricket Association Stadium,0,Normal,7 wickets,RPS vs GL  ·  14 Apr 2016
+583,2016,2016-04-15,A Mishra,DC,Delhi Daredevils,KXIP,Feroz Shah Kotla,0,Normal,8 wickets,KXIP vs DC  ·  15 Apr 2016
+584,2016,2016-04-16,G Gambhir,KKR,Kolkata Knight Riders,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,8 wickets,SRH vs KKR  ·  16 Apr 2016
+585,2016,2016-04-16,AJ Finch,GL,Gujarat Lions,MI,Wankhede Stadium,0,Normal,3 wickets,MI vs GL  ·  16 Apr 2016
+586,2016,2016-04-17,M Vohra,KXIP,Kings XI Punjab,RPS,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,RPS vs KXIP  ·  17 Apr 2016
+587,2016,2016-04-17,Q de Kock,DC,Delhi Daredevils,RCB,M Chinnaswamy Stadium,0,Normal,7 wickets,RCB vs DC  ·  17 Apr 2016
+588,2016,2016-04-18,DA Warner,SRH,Sunrisers Hyderabad,MI,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,MI vs SRH  ·  18 Apr 2016
+589,2016,2016-04-19,RV Uthappa,KKR,Kolkata Knight Riders,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,KXIP vs KKR  ·  19 Apr 2016
+590,2016,2016-04-20,RG Sharma,MI,Mumbai Indians,RCB,Wankhede Stadium,0,Normal,6 wickets,RCB vs MI  ·  20 Apr 2016
+591,2016,2016-04-21,B Kumar,SRH,Sunrisers Hyderabad,GL,Saurashtra Cricket Association Stadium,0,Normal,10 wickets,GL vs SRH  ·  21 Apr 2016
+592,2016,2016-04-22,AB de Villiers,RCB,Royal Challengers Bangalore,RPS,Maharashtra Cricket Association Stadium,0,Normal,13 runs,RCB vs RPS  ·  22 Apr 2016
+593,2016,2016-04-23,SV Samson,DC,Delhi Daredevils,MI,Feroz Shah Kotla,0,Normal,10 runs,DC vs MI  ·  23 Apr 2016
+594,2016,2016-04-23,Mustafizur Rahman,SRH,Sunrisers Hyderabad,KXIP,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,KXIP vs SRH  ·  23 Apr 2016
+595,2016,2016-04-24,V Kohli,GL,Gujarat Lions,RCB,Saurashtra Cricket Association Stadium,0,Normal,6 wickets,RCB vs GL  ·  24 Apr 2016
+596,2016,2016-04-24,SA Yadav,KKR,Kolkata Knight Riders,RPS,Maharashtra Cricket Association Stadium,0,Normal,2 wickets,RPS vs KKR  ·  24 Apr 2016
+597,2016,2016-04-25,PA Patel,MI,Mumbai Indians,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,25 runs,MI vs KXIP  ·  25 Apr 2016
+598,2016,2016-04-26,AB Dinda,RPS,Rising Pune Supergiants,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,34 runs (D/L),SRH vs RPS  ·  26 Apr 2016
+599,2016,2016-04-27,CH Morris,GL,Gujarat Lions,DC,Feroz Shah Kotla,0,Normal,1 run,GL vs DC  ·  27 Apr 2016
+600,2016,2016-04-28,RG Sharma,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,6 wickets,KKR vs MI  ·  28 Apr 2016
+601,2016,2016-04-29,DR Smith,GL,Gujarat Lions,RPS,Maharashtra Cricket Association Stadium,0,Normal,3 wickets,RPS vs GL  ·  29 Apr 2016
+602,2016,2016-04-30,CR Brathwaite,DC,Delhi Daredevils,KKR,Feroz Shah Kotla,0,Normal,27 runs,DC vs KKR  ·  30 Apr 2016
+603,2016,2016-04-30,DA Warner,SRH,Sunrisers Hyderabad,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,15 runs,SRH vs RCB  ·  30 Apr 2016
+604,2016,2016-05-01,AR Patel,KXIP,Kings XI Punjab,GL,Saurashtra Cricket Association Stadium,0,Normal,23 runs,KXIP vs GL  ·  01 May 2016
+605,2016,2016-05-01,RG Sharma,MI,Mumbai Indians,RPS,Maharashtra Cricket Association Stadium,0,Normal,8 wickets,RPS vs MI  ·  01 May 2016
+606,2016,2016-05-02,AD Russell,KKR,Kolkata Knight Riders,RCB,M Chinnaswamy Stadium,0,Normal,5 wickets,RCB vs KKR  ·  02 May 2016
+607,2016,2016-05-03,RR Pant,DC,Delhi Daredevils,GL,Saurashtra Cricket Association Stadium,0,Normal,8 wickets,GL vs DC  ·  03 May 2016
+608,2016,2016-05-04,AD Russell,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,7 runs,KKR vs KXIP  ·  04 May 2016
+609,2016,2016-05-05,AM Rahane,RPS,Rising Pune Supergiants,DC,Feroz Shah Kotla,0,Normal,7 wickets,DC vs RPS  ·  05 May 2016
+610,2016,2016-05-06,B Kumar,SRH,Sunrisers Hyderabad,GL,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,GL vs SRH  ·  06 May 2016
+611,2016,2016-05-07,V Kohli,RCB,Royal Challengers Bangalore,RPS,M Chinnaswamy Stadium,0,Normal,7 wickets,RPS vs RCB  ·  07 May 2016
+612,2016,2016-05-07,MP Stoinis,KXIP,Kings XI Punjab,DC,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,9 runs,KXIP vs DC  ·  07 May 2016
+613,2016,2016-05-08,A Nehra,SRH,Sunrisers Hyderabad,MI,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,85 runs,SRH vs MI  ·  08 May 2016
+614,2016,2016-05-08,P Kumar,GL,Gujarat Lions,KKR,Eden Gardens,0,Normal,5 wickets,KKR vs GL  ·  08 May 2016
+615,2016,2016-05-09,SR Watson,RCB,Royal Challengers Bangalore,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,1 run,RCB vs KXIP  ·  09 May 2016
+616,2016,2016-05-10,A Zampa,SRH,Sunrisers Hyderabad,RPS,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,4 runs,SRH vs RPS  ·  10 May 2016
+617,2016,2016-05-11,KH Pandya,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,6 wickets,RCB vs MI  ·  11 May 2016
+618,2016,2016-05-12,CH Morris,DC,Delhi Daredevils,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,SRH vs DC  ·  12 May 2016
+619,2016,2016-05-13,MP Stoinis,KXIP,Kings XI Punjab,MI,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,7 wickets,MI vs KXIP  ·  13 May 2016
+620,2016,2016-05-14,AB de Villiers,RCB,Royal Challengers Bangalore,GL,M Chinnaswamy Stadium,0,Normal,144 runs,RCB vs GL  ·  14 May 2016
+621,2016,2016-05-14,YK Pathan,KKR,Kolkata Knight Riders,RPS,Eden Gardens,0,Normal,8 wickets (D/L),RPS vs KKR  ·  14 May 2016
+622,2016,2016-05-15,HM Amla,SRH,Sunrisers Hyderabad,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,KXIP vs SRH  ·  15 May 2016
+623,2016,2016-05-15,KH Pandya,MI,Mumbai Indians,DC,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,80 runs,MI vs DC  ·  15 May 2016
+624,2016,2016-05-16,V Kohli,RCB,Royal Challengers Bangalore,KKR,Eden Gardens,0,Normal,9 wickets,KKR vs RCB  ·  16 May 2016
+625,2016,2016-05-17,AB Dinda,RPS,Rising Pune Supergiants,DC,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,19 runs (D/L),DC vs RPS  ·  17 May 2016
+626,2016,2016-05-18,V Kohli,RCB,Royal Challengers Bangalore,KXIP,M Chinnaswamy Stadium,0,Normal,82 runs (D/L),RCB vs KXIP  ·  18 May 2016
+627,2016,2016-05-19,DR Smith,GL,Gujarat Lions,KKR,Green Park,0,Normal,6 wickets,KKR vs GL  ·  19 May 2016
+628,2016,2016-05-20,KK Nair,DC,Delhi Daredevils,SRH,Shaheed Veer Narayan Singh International Stadium,0,Normal,6 wickets,SRH vs DC  ·  20 May 2016
+629,2016,2016-05-21,MS Dhoni,RPS,Rising Pune Supergiants,KXIP,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,4 wickets,KXIP vs RPS  ·  21 May 2016
+630,2016,2016-05-21,SK Raina,GL,Gujarat Lions,MI,Green Park,0,Normal,6 wickets,MI vs GL  ·  21 May 2016
+631,2016,2016-05-22,YK Pathan,KKR,Kolkata Knight Riders,SRH,Eden Gardens,0,Normal,22 runs,KKR vs SRH  ·  22 May 2016
+632,2016,2016-05-22,V Kohli,RCB,Royal Challengers Bangalore,DC,Shaheed Veer Narayan Singh International Stadium,0,Normal,6 wickets,DC vs RCB  ·  22 May 2016
+633,2016,2016-05-24,AB de Villiers,RCB,Royal Challengers Bangalore,GL,M Chinnaswamy Stadium,0,Normal,4 wickets,GL vs RCB  ·  24 May 2016
+634,2016,2016-05-25,MC Henriques,SRH,Sunrisers Hyderabad,KKR,Feroz Shah Kotla,0,Normal,22 runs,SRH vs KKR  ·  25 May 2016
+635,2016,2016-05-27,DA Warner,SRH,Sunrisers Hyderabad,GL,Feroz Shah Kotla,0,Normal,4 wickets,GL vs SRH  ·  27 May 2016
+636,2016,2016-05-29,BCJ Cutting,SRH,Sunrisers Hyderabad,RCB,M Chinnaswamy Stadium,1,Normal,8 runs,SRH vs RCB  ·  29 May 2016
+1,2017,2017-04-05,Yuvraj Singh,SRH,Sunrisers Hyderabad,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,35 runs,SRH vs RCB  ·  05 Apr 2017
+2,2017,2017-04-06,SPD Smith,RPS,Rising Pune Supergiant,MI,Maharashtra Cricket Association Stadium,0,Normal,7 wickets,MI vs RPS  ·  06 Apr 2017
+3,2017,2017-04-07,CA Lynn,KKR,Kolkata Knight Riders,GL,Saurashtra Cricket Association Stadium,0,Normal,10 wickets,GL vs KKR  ·  07 Apr 2017
+4,2017,2017-04-08,GJ Maxwell,KXIP,Kings XI Punjab,RPS,Holkar Cricket Stadium,0,Normal,6 wickets,RPS vs KXIP  ·  08 Apr 2017
+5,2017,2017-04-08,KM Jadhav,RCB,Royal Challengers Bangalore,DC,M Chinnaswamy Stadium,0,Normal,15 runs,RCB vs DC  ·  08 Apr 2017
+6,2017,2017-04-09,Rashid Khan,SRH,Sunrisers Hyderabad,GL,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 wickets,GL vs SRH  ·  09 Apr 2017
+7,2017,2017-04-09,N Rana,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,4 wickets,KKR vs MI  ·  09 Apr 2017
+8,2017,2017-04-10,AR Patel,KXIP,Kings XI Punjab,RCB,Holkar Cricket Stadium,0,Normal,8 wickets,RCB vs KXIP  ·  10 Apr 2017
+9,2017,2017-04-11,SV Samson,DC,Delhi Daredevils,RPS,Maharashtra Cricket Association Stadium,0,Normal,97 runs,DC vs RPS  ·  11 Apr 2017
+10,2017,2017-04-12,JJ Bumrah,MI,Mumbai Indians,SRH,Wankhede Stadium,0,Normal,4 wickets,SRH vs MI  ·  12 Apr 2017
+11,2017,2017-04-13,SP Narine,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,8 wickets,KXIP vs KKR  ·  13 Apr 2017
+12,2017,2017-04-14,KA Pollard,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,4 wickets,RCB vs MI  ·  14 Apr 2017
+13,2017,2017-04-14,AJ Tye,GL,Gujarat Lions,RPS,Saurashtra Cricket Association Stadium,0,Normal,7 wickets,RPS vs GL  ·  14 Apr 2017
+14,2017,2017-04-15,RV Uthappa,KKR,Kolkata Knight Riders,SRH,Eden Gardens,0,Normal,17 runs,KKR vs SRH  ·  15 Apr 2017
+15,2017,2017-04-15,CJ Anderson,DC,Delhi Daredevils,KXIP,Feroz Shah Kotla,0,Normal,51 runs,DC vs KXIP  ·  15 Apr 2017
+16,2017,2017-04-16,N Rana,MI,Mumbai Indians,GL,Wankhede Stadium,0,Normal,6 wickets,GL vs MI  ·  16 Apr 2017
+17,2017,2017-04-16,BA Stokes,RPS,Rising Pune Supergiant,RCB,M Chinnaswamy Stadium,0,Normal,27 runs,RPS vs RCB  ·  16 Apr 2017
+18,2017,2017-04-17,NM Coulter-Nile,KKR,Kolkata Knight Riders,DC,Feroz Shah Kotla,0,Normal,4 wickets,DC vs KKR  ·  17 Apr 2017
+19,2017,2017-04-17,B Kumar,SRH,Sunrisers Hyderabad,KXIP,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 runs,SRH vs KXIP  ·  17 Apr 2017
+20,2017,2017-04-18,CH Gayle,RCB,Royal Challengers Bangalore,GL,Saurashtra Cricket Association Stadium,0,Normal,21 runs,RCB vs GL  ·  18 Apr 2017
+21,2017,2017-04-19,KS Williamson,SRH,Sunrisers Hyderabad,DC,"Rajiv Gandhi International Stadium, Uppal",0,Normal,15 runs,SRH vs DC  ·  19 Apr 2017
+22,2017,2017-04-20,JC Buttler,MI,Mumbai Indians,KXIP,Holkar Cricket Stadium,0,Normal,8 wickets,KXIP vs MI  ·  20 Apr 2017
+23,2017,2017-04-21,SK Raina,GL,Gujarat Lions,KKR,Eden Gardens,0,Normal,4 wickets,KKR vs GL  ·  21 Apr 2017
+24,2017,2017-04-22,MJ McClenaghan,MI,Mumbai Indians,DC,Wankhede Stadium,0,Normal,14 runs,MI vs DC  ·  22 Apr 2017
+25,2017,2017-04-22,MS Dhoni,RPS,Rising Pune Supergiant,SRH,Maharashtra Cricket Association Stadium,0,Normal,6 wickets,SRH vs RPS  ·  22 Apr 2017
+26,2017,2017-04-23,HM Amla,KXIP,Kings XI Punjab,GL,Saurashtra Cricket Association Stadium,0,Normal,26 runs,KXIP vs GL  ·  23 Apr 2017
+27,2017,2017-04-23,NM Coulter-Nile,KKR,Kolkata Knight Riders,RCB,Eden Gardens,0,Normal,82 runs,KKR vs RCB  ·  23 Apr 2017
+28,2017,2017-04-24,BA Stokes,RPS,Rising Pune Supergiant,MI,Wankhede Stadium,0,Normal,3 runs,RPS vs MI  ·  24 Apr 2017
+29,2017,2017-04-26,RV Uthappa,KKR,Kolkata Knight Riders,RPS,Maharashtra Cricket Association Stadium,0,Normal,7 wickets,RPS vs KKR  ·  26 Apr 2017
+30,2017,2017-04-27,AJ Tye,GL,Gujarat Lions,RCB,M Chinnaswamy Stadium,0,Normal,7 wickets,RCB vs GL  ·  27 Apr 2017
+31,2017,2017-04-28,G Gambhir,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,7 wickets,DC vs KKR  ·  28 Apr 2017
+32,2017,2017-04-28,Rashid Khan,SRH,Sunrisers Hyderabad,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,26 runs,SRH vs KXIP  ·  28 Apr 2017
+33,2017,2017-04-29,LH Ferguson,RPS,Rising Pune Supergiant,RCB,Maharashtra Cricket Association Stadium,0,Normal,61 runs,RPS vs RCB  ·  29 Apr 2017
+34,2017,2017-04-29,KH Pandya,MI,Mumbai Indians,GL,Saurashtra Cricket Association Stadium,0,Tie,Super Over,GL vs MI  ·  29 Apr 2017
+35,2017,2017-04-30,Sandeep Sharma,KXIP,Kings XI Punjab,DC,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,10 wickets,DC vs KXIP  ·  30 Apr 2017
+36,2017,2017-04-30,DA Warner,SRH,Sunrisers Hyderabad,KKR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,48 runs,SRH vs KKR  ·  30 Apr 2017
+37,2017,2017-05-01,RG Sharma,MI,Mumbai Indians,RCB,Wankhede Stadium,0,Normal,5 wickets,RCB vs MI  ·  01 May 2017
+38,2017,2017-05-01,BA Stokes,RPS,Rising Pune Supergiant,GL,Maharashtra Cricket Association Stadium,0,Normal,5 wickets,GL vs RPS  ·  01 May 2017
+39,2017,2017-05-02,Mohammed Shami,DC,Delhi Daredevils,SRH,Feroz Shah Kotla,0,Normal,6 wickets,SRH vs DC  ·  02 May 2017
+40,2017,2017-05-03,RA Tripathi,RPS,Rising Pune Supergiant,KKR,Eden Gardens,0,Normal,4 wickets,KKR vs RPS  ·  03 May 2017
+41,2017,2017-05-04,RR Pant,DC,Delhi Daredevils,GL,Feroz Shah Kotla,0,Normal,7 wickets,GL vs DC  ·  04 May 2017
+42,2017,2017-05-05,Sandeep Sharma,KXIP,Kings XI Punjab,RCB,M Chinnaswamy Stadium,0,Normal,19 runs,KXIP vs RCB  ·  05 May 2017
+43,2017,2017-05-06,JD Unadkat,RPS,Rising Pune Supergiant,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,12 runs,RPS vs SRH  ·  06 May 2017
+44,2017,2017-05-06,LMP Simmons,MI,Mumbai Indians,DC,Feroz Shah Kotla,0,Normal,146 runs,MI vs DC  ·  06 May 2017
+45,2017,2017-05-07,SP Narine,KKR,Kolkata Knight Riders,RCB,M Chinnaswamy Stadium,0,Normal,6 wickets,RCB vs KKR  ·  07 May 2017
+46,2017,2017-05-07,DR Smith,GL,Gujarat Lions,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,KXIP vs GL  ·  07 May 2017
+47,2017,2017-05-08,S Dhawan,SRH,Sunrisers Hyderabad,MI,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,MI vs SRH  ·  08 May 2017
+48,2017,2017-05-09,MM Sharma,KXIP,Kings XI Punjab,KKR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,14 runs,KXIP vs KKR  ·  09 May 2017
+49,2017,2017-05-10,SS Iyer,DC,Delhi Daredevils,GL,Green Park,0,Normal,2 wickets,GL vs DC  ·  10 May 2017
+50,2017,2017-05-11,WP Saha,KXIP,Kings XI Punjab,MI,Wankhede Stadium,0,Normal,7 runs,KXIP vs MI  ·  11 May 2017
+51,2017,2017-05-12,KK Nair,DC,Delhi Daredevils,RPS,Feroz Shah Kotla,0,Normal,7 runs,DC vs RPS  ·  12 May 2017
+52,2017,2017-05-13,Mohammed Siraj,SRH,Sunrisers Hyderabad,GL,Green Park,0,Normal,8 wickets,GL vs SRH  ·  13 May 2017
+53,2017,2017-05-13,AT Rayudu,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,9 runs,MI vs KKR  ·  13 May 2017
+54,2017,2017-05-14,JD Unadkat,RPS,Rising Pune Supergiant,KXIP,Maharashtra Cricket Association Stadium,0,Normal,9 wickets,KXIP vs RPS  ·  14 May 2017
+55,2017,2017-05-14,HV Patel,RCB,Royal Challengers Bangalore,DC,Feroz Shah Kotla,0,Normal,10 runs,RCB vs DC  ·  14 May 2017
+56,2017,2017-05-16,Washington Sundar,RPS,Rising Pune Supergiant,MI,Wankhede Stadium,0,Normal,20 runs,RPS vs MI  ·  16 May 2017
+57,2017,2017-05-17,NM Coulter-Nile,KKR,Kolkata Knight Riders,SRH,M Chinnaswamy Stadium,0,Normal,7 wickets (D/L),SRH vs KKR  ·  17 May 2017
+58,2017,2017-05-19,KV Sharma,MI,Mumbai Indians,KKR,M Chinnaswamy Stadium,0,Normal,6 wickets,KKR vs MI  ·  19 May 2017
+59,2017,2017-05-21,KH Pandya,MI,Mumbai Indians,RPS,"Rajiv Gandhi International Stadium, Uppal",1,Normal,1 run,MI vs RPS  ·  21 May 2017
+7894,2018,2018-04-07,DJ Bravo,CSK,Chennai Super Kings,MI,Wankhede Stadium,0,Normal,1 wicket,MI vs CSK  ·  07 Apr 2018
+7895,2018,2018-04-08,KL Rahul,KXIP,Kings XI Punjab,DC,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,DC vs KXIP  ·  08 Apr 2018
+7896,2018,2018-04-08,SP Narine,KKR,Kolkata Knight Riders,RCB,Eden Gardens,0,Normal,4 wickets,RCB vs KKR  ·  08 Apr 2018
+7897,2018,2018-04-09,S Dhawan,SRH,Sunrisers Hyderabad,RR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 wickets,RR vs SRH  ·  09 Apr 2018
+7898,2018,2018-04-10,SW Billings,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,5 wickets,KKR vs CSK  ·  10 Apr 2018
+7899,2018,2018-04-11,SV Samson,RR,Rajasthan Royals,DC,Sawai Mansingh Stadium,0,Normal,10 runs (D/L),RR vs DC  ·  11 Apr 2018
+7900,2018,2018-04-12,Rashid Khan,SRH,Sunrisers Hyderabad,MI,"Rajiv Gandhi International Stadium, Uppal",0,Normal,1 wicket,MI vs SRH  ·  12 Apr 2018
+7901,2018,2018-04-13,UT Yadav,RCB,Royal Challengers Bangalore,KXIP,M Chinnaswamy Stadium,0,Normal,4 wickets,KXIP vs RCB  ·  13 Apr 2018
+7902,2018,2018-04-14,JJ Roy,DC,Delhi Daredevils,MI,Wankhede Stadium,0,Normal,7 wickets,MI vs DC  ·  14 Apr 2018
+7903,2018,2018-04-14,B Stanlake,SRH,Sunrisers Hyderabad,KKR,Eden Gardens,0,Normal,5 wickets,KKR vs SRH  ·  14 Apr 2018
+7904,2018,2018-04-15,SV Samson,RR,Rajasthan Royals,RCB,M Chinnaswamy Stadium,0,Normal,19 runs,RR vs RCB  ·  15 Apr 2018
+7905,2018,2018-04-15,CH Gayle,KXIP,Kings XI Punjab,CSK,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,4 runs,KXIP vs CSK  ·  15 Apr 2018
+7906,2018,2018-04-16,N Rana,KKR,Kolkata Knight Riders,DC,Eden Gardens,0,Normal,71 runs,KKR vs DC  ·  16 Apr 2018
+7907,2018,2018-04-17,RG Sharma,MI,Mumbai Indians,RCB,Wankhede Stadium,0,Normal,46 runs,MI vs RCB  ·  17 Apr 2018
+7908,2018,2018-04-18,N Rana,KKR,Kolkata Knight Riders,RR,Sawai Mansingh Stadium,0,Normal,7 wickets,RR vs KKR  ·  18 Apr 2018
+7909,2018,2018-04-19,CH Gayle,KXIP,Kings XI Punjab,SRH,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,15 runs,KXIP vs SRH  ·  19 Apr 2018
+7910,2018,2018-04-20,SR Watson,CSK,Chennai Super Kings,RR,Maharashtra Cricket Association Stadium,0,Normal,64 runs,CSK vs RR  ·  20 Apr 2018
+7911,2018,2018-04-21,KL Rahul,KXIP,Kings XI Punjab,KKR,Eden Gardens,0,Normal,9 wickets (D/L),KKR vs KXIP  ·  21 Apr 2018
+7912,2018,2018-04-21,AB de Villiers,RCB,Royal Challengers Bangalore,DC,M Chinnaswamy Stadium,0,Normal,6 wickets,DC vs RCB  ·  21 Apr 2018
+7913,2018,2018-04-22,AT Rayudu,CSK,Chennai Super Kings,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,4 runs,CSK vs SRH  ·  22 Apr 2018
+7914,2018,2018-04-22,J Archer,RR,Rajasthan Royals,MI,Sawai Mansingh Stadium,0,Normal,3 wickets,MI vs RR  ·  22 Apr 2018
+7915,2018,2018-04-23,AS Rajpoot,KXIP,Kings XI Punjab,DC,Feroz Shah Kotla,0,Normal,4 runs,KXIP vs DC  ·  23 Apr 2018
+7916,2018,2018-04-24,Rashid Khan,SRH,Sunrisers Hyderabad,MI,Wankhede Stadium,0,Normal,31 runs,SRH vs MI  ·  24 Apr 2018
+7917,2018,2018-04-25,MS Dhoni,CSK,Chennai Super Kings,RCB,M Chinnaswamy Stadium,0,Normal,5 wickets,RCB vs CSK  ·  25 Apr 2018
+7918,2018,2018-04-26,AS Rajpoot,SRH,Sunrisers Hyderabad,KXIP,"Rajiv Gandhi International Stadium, Uppal",0,Normal,13 runs,SRH vs KXIP  ·  26 Apr 2018
+7919,2018,2018-04-27,SS Iyer,DC,Delhi Daredevils,KKR,Feroz Shah Kotla,0,Normal,55 runs,DC vs KKR  ·  27 Apr 2018
+7920,2018,2018-04-28,RG Sharma,MI,Mumbai Indians,CSK,Maharashtra Cricket Association Stadium,0,Normal,8 wickets,CSK vs MI  ·  28 Apr 2018
+7921,2018,2018-04-29,KS Williamson,SRH,Sunrisers Hyderabad,RR,Sawai Mansingh Stadium,0,Normal,11 runs,SRH vs RR  ·  29 Apr 2018
+7922,2018,2018-04-29,CA Lynn,KKR,Kolkata Knight Riders,RCB,M Chinnaswamy Stadium,0,Normal,6 wickets,RCB vs KKR  ·  29 Apr 2018
+7923,2018,2018-04-30,SR Watson,CSK,Chennai Super Kings,DC,Maharashtra Cricket Association Stadium,0,Normal,13 runs,CSK vs DC  ·  30 Apr 2018
+7924,2018,2018-05-01,TG Southee,RCB,Royal Challengers Bangalore,MI,M Chinnaswamy Stadium,0,Normal,14 runs,RCB vs MI  ·  01 May 2018
+7925,2018,2018-05-02,RR Pant,DC,Delhi Daredevils,RR,Feroz Shah Kotla,0,Normal,4 runs (D/L),DC vs RR  ·  02 May 2018
+7926,2018,2018-05-03,SP Narine,KKR,Kolkata Knight Riders,CSK,Eden Gardens,0,Normal,6 wickets,CSK vs KKR  ·  03 May 2018
+7927,2018,2018-05-04,AS Yadav,MI,Mumbai Indians,KXIP,Holkar Cricket Stadium,0,Normal,6 wickets,KXIP vs MI  ·  04 May 2018
+7928,2018,2018-05-05,RA Jadeja,CSK,Chennai Super Kings,RCB,Maharashtra Cricket Association Stadium,0,Normal,6 wickets,RCB vs CSK  ·  05 May 2018
+7929,2018,2018-05-05,Rashid Khan,SRH,Sunrisers Hyderabad,DC,"Rajiv Gandhi International Stadium, Uppal",0,Normal,7 wickets,DC vs SRH  ·  05 May 2018
+7930,2018,2018-05-06,HH Pandya,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,13 runs,MI vs KKR  ·  06 May 2018
+7931,2018,2018-05-06,M Ur Rahman,KXIP,Kings XI Punjab,RR,Holkar Cricket Stadium,0,Normal,6 wickets,RR vs KXIP  ·  06 May 2018
+7932,2018,2018-05-07,KS Williamson,SRH,Sunrisers Hyderabad,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 runs,SRH vs RCB  ·  07 May 2018
+7933,2018,2018-05-08,JC Buttler,RR,Rajasthan Royals,KXIP,Sawai Mansingh Stadium,0,Normal,15 runs,RR vs KXIP  ·  08 May 2018
+7934,2018,2018-05-09,Ishan Kishan,MI,Mumbai Indians,KKR,Eden Gardens,0,Normal,102 runs,MI vs KKR  ·  09 May 2018
+7935,2018,2018-05-10,S Dhawan,SRH,Sunrisers Hyderabad,DC,Feroz Shah Kotla,0,Normal,9 wickets,DC vs SRH  ·  10 May 2018
+7936,2018,2018-05-11,JC Buttler,RR,Rajasthan Royals,CSK,Sawai Mansingh Stadium,0,Normal,4 wickets,CSK vs RR  ·  11 May 2018
+7937,2018,2018-05-12,SP Narine,KKR,Kolkata Knight Riders,KXIP,Holkar Cricket Stadium,0,Normal,31 runs,KKR vs KXIP  ·  12 May 2018
+7938,2018,2018-05-12,AB de Villiers,RCB,Royal Challengers Bangalore,DC,Feroz Shah Kotla,0,Normal,5 wickets,DC vs RCB  ·  12 May 2018
+7939,2018,2018-05-13,AT Rayudu,CSK,Chennai Super Kings,SRH,Maharashtra Cricket Association Stadium,0,Normal,8 wickets,SRH vs CSK  ·  13 May 2018
+7940,2018,2018-05-13,JC Buttler,RR,Rajasthan Royals,MI,Wankhede Stadium,0,Normal,7 wickets,MI vs RR  ·  13 May 2018
+7941,2018,2018-05-14,UT Yadav,RCB,Royal Challengers Bangalore,KXIP,Holkar Cricket Stadium,0,Normal,10 wickets,KXIP vs RCB  ·  14 May 2018
+7942,2018,2018-05-15,Kuldeep Yadav,KKR,Kolkata Knight Riders,RR,Eden Gardens,0,Normal,6 wickets,RR vs KKR  ·  15 May 2018
+7943,2018,2018-05-16,JJ Bumrah,MI,Mumbai Indians,KXIP,Wankhede Stadium,0,Normal,3 runs,MI vs KXIP  ·  16 May 2018
+7944,2018,2018-05-17,AB de Villiers,RCB,Royal Challengers Bangalore,SRH,M Chinnaswamy Stadium,0,Normal,14 runs,RCB vs SRH  ·  17 May 2018
+7945,2018,2018-05-18,HV Patel,DC,Delhi Daredevils,CSK,Feroz Shah Kotla,0,Normal,34 runs,DC vs CSK  ·  18 May 2018
+7946,2018,2018-05-19,S Gopal,RR,Rajasthan Royals,RCB,Sawai Mansingh Stadium,0,Normal,30 runs,RR vs RCB  ·  19 May 2018
+7947,2018,2018-05-19,CA Lynn,KKR,Kolkata Knight Riders,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,SRH vs KKR  ·  19 May 2018
+7948,2018,2018-05-20,A Mishra,DC,Delhi Daredevils,MI,Feroz Shah Kotla,0,Normal,11 runs,DC vs MI  ·  20 May 2018
+7949,2018,2018-05-20,L Ngidi,CSK,Chennai Super Kings,KXIP,Maharashtra Cricket Association Stadium,0,Normal,5 wickets,KXIP vs CSK  ·  20 May 2018
+7950,2018,2018-05-22,F du Plessis,CSK,Chennai Super Kings,SRH,Wankhede Stadium,0,Normal,2 wickets,SRH vs CSK  ·  22 May 2018
+7951,2018,2018-05-23,AD Russell,KKR,Kolkata Knight Riders,RR,Eden Gardens,0,Normal,25 runs,KKR vs RR  ·  23 May 2018
+7952,2018,2018-05-25,Rashid Khan,SRH,Sunrisers Hyderabad,KKR,Eden Gardens,0,Normal,14 runs,SRH vs KKR  ·  25 May 2018
+7953,2018,2018-05-27,SR Watson,CSK,Chennai Super Kings,SRH,Wankhede Stadium,1,Normal,8 wickets,SRH vs CSK  ·  27 May 2018
+11137,2019,2019-03-23,Harbhajan Singh,CSK,Chennai Super Kings,RCB,"MA Chidambaram Stadium, Chepauk",0,Normal,7 wickets,RCB vs CSK  ·  23 Mar 2019
+11138,2019,2019-03-24,AD Russell,KKR,Kolkata Knight Riders,SRH,Eden Gardens,0,Normal,6 wickets,SRH vs KKR  ·  24 Mar 2019
+11139,2019,2019-03-24,RR Pant,DC,Delhi Capitals,MI,Wankhede Stadium,0,Normal,37 runs,DC vs MI  ·  24 Mar 2019
+11140,2019,2019-03-25,CH Gayle,KXIP,Kings XI Punjab,RR,Sawai Mansingh Stadium,0,Normal,14 runs,KXIP vs RR  ·  25 Mar 2019
+11141,2019,2019-03-26,SR Watson,CSK,Chennai Super Kings,DC,Feroz Shah Kotla,0,Normal,6 wickets,DC vs CSK  ·  26 Mar 2019
+11142,2019,2019-03-27,AD Russell,KKR,Kolkata Knight Riders,KXIP,Eden Gardens,0,Normal,28 runs,KKR vs KXIP  ·  27 Mar 2019
+11143,2019,2019-03-28,JJ Bumrah,MI,Mumbai Indians,RCB,M Chinnaswamy Stadium,0,Normal,6 runs,MI vs RCB  ·  28 Mar 2019
+11144,2019,2019-03-29,Rashid Khan,SRH,Sunrisers Hyderabad,RR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,5 wickets,RR vs SRH  ·  29 Mar 2019
+11145,2019,2019-03-30,MA Agarwal,KXIP,Kings XI Punjab,MI,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,8 wickets,MI vs KXIP  ·  30 Mar 2019
+11146,2019,2019-03-30,P Shaw,DC,Delhi Capitals,KKR,Feroz Shah Kotla,0,Tie,Super Over,KKR vs DC  ·  30 Mar 2019
+11147,2019,2019-03-31,J Bairstow,SRH,Sunrisers Hyderabad,RCB,"Rajiv Gandhi International Stadium, Uppal",0,Normal,118 runs,SRH vs RCB  ·  31 Mar 2019
+11148,2019,2019-03-31,MS Dhoni,CSK,Chennai Super Kings,RR,"MA Chidambaram Stadium, Chepauk",0,Normal,8 runs,CSK vs RR  ·  31 Mar 2019
+11149,2019,2019-04-01,S Curran,KXIP,Kings XI Punjab,DC,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,14 runs,KXIP vs DC  ·  01 Apr 2019
+11150,2019,2019-04-02,S Gopal,RR,Rajasthan Royals,RCB,Sawai Mansingh Stadium,0,Normal,7 wickets,RCB vs RR  ·  02 Apr 2019
+11151,2019,2019-04-03,HH Pandya,MI,Mumbai Indians,CSK,Wankhede Stadium,0,Normal,37 runs,MI vs CSK  ·  03 Apr 2019
+11152,2019,2019-04-04,J Bairstow,SRH,Sunrisers Hyderabad,DC,Feroz Shah Kotla,0,Normal,5 wickets,DC vs SRH  ·  04 Apr 2019
+11153,2019,2019-04-05,AD Russell,KKR,Kolkata Knight Riders,RCB,M Chinnaswamy Stadium,0,Normal,5 wickets,RCB vs KKR  ·  05 Apr 2019
+11309,2019,2019-04-06,Harbhajan Singh,CSK,Chennai Super Kings,KXIP,"MA Chidambaram Stadium, Chepauk",0,Normal,22 runs,CSK vs KXIP  ·  06 Apr 2019
+11310,2019,2019-04-06,A Joseph,MI,Mumbai Indians,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,40 runs,MI vs SRH  ·  06 Apr 2019
+11311,2019,2019-04-07,K Rabada,DC,Delhi Capitals,RCB,M Chinnaswamy Stadium,0,Normal,4 wickets,RCB vs DC  ·  07 Apr 2019
+11312,2019,2019-04-07,H Gurney,KKR,Kolkata Knight Riders,RR,Sawai Mansingh Stadium,0,Normal,8 wickets,RR vs KKR  ·  07 Apr 2019
+11313,2019,2019-04-08,KL Rahul,KXIP,Kings XI Punjab,SRH,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,SRH vs KXIP  ·  08 Apr 2019
+11314,2019,2019-04-09,DL Chahar,CSK,Chennai Super Kings,KKR,"MA Chidambaram Stadium, Chepauk",0,Normal,7 wickets,KKR vs CSK  ·  09 Apr 2019
+11315,2019,2019-04-10,KA Pollard,MI,Mumbai Indians,KXIP,Wankhede Stadium,0,Normal,3 wickets,KXIP vs MI  ·  10 Apr 2019
+11316,2019,2019-04-11,MS Dhoni,CSK,Chennai Super Kings,RR,Sawai Mansingh Stadium,0,Normal,4 wickets,RR vs CSK  ·  11 Apr 2019
+11317,2019,2019-04-12,S Dhawan,DC,Delhi Capitals,KKR,Eden Gardens,0,Normal,7 wickets,KKR vs DC  ·  12 Apr 2019
+11318,2019,2019-04-13,JC Buttler,RR,Rajasthan Royals,MI,Wankhede Stadium,0,Normal,4 wickets,MI vs RR  ·  13 Apr 2019
+11319,2019,2019-04-13,AB de Villiers,RCB,Royal Challengers Bangalore,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,8 wickets,KXIP vs RCB  ·  13 Apr 2019
+11320,2019,2019-04-14,Imran Tahir,CSK,Chennai Super Kings,KKR,Eden Gardens,0,Normal,5 wickets,KKR vs CSK  ·  14 Apr 2019
+11321,2019,2019-04-14,K Paul,DC,Delhi Capitals,SRH,"Rajiv Gandhi International Stadium, Uppal",0,Normal,39 runs,DC vs SRH  ·  14 Apr 2019
+11322,2019,2019-04-15,SL Malinga,MI,Mumbai Indians,RCB,Wankhede Stadium,0,Normal,5 wickets,RCB vs MI  ·  15 Apr 2019
+11323,2019,2019-04-16,R Ashwin,KXIP,Kings XI Punjab,RR,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,12 runs,KXIP vs RR  ·  16 Apr 2019
+11324,2019,2019-04-17,DA Warner,SRH,Sunrisers Hyderabad,CSK,"Rajiv Gandhi International Stadium, Uppal",0,Normal,6 wickets,CSK vs SRH  ·  17 Apr 2019
+11325,2019,2019-04-18,HH Pandya,MI,Mumbai Indians,DC,Feroz Shah Kotla,0,Normal,40 runs,MI vs DC  ·  18 Apr 2019
+11326,2019,2019-04-19,V Kohli,RCB,Royal Challengers Bangalore,KKR,Eden Gardens,0,Normal,10 runs,RCB vs KKR  ·  19 Apr 2019
+11327,2019,2019-04-20,SPD Smith,RR,Rajasthan Royals,MI,Sawai Mansingh Stadium,0,Normal,5 wickets,MI vs RR  ·  20 Apr 2019
+11328,2019,2019-04-20,SS Iyer,DC,Delhi Capitals,KXIP,Feroz Shah Kotla,0,Normal,5 wickets,KXIP vs DC  ·  20 Apr 2019
+11329,2019,2019-04-21,K Ahmed,SRH,Sunrisers Hyderabad,KKR,"Rajiv Gandhi International Stadium, Uppal",0,Normal,9 wickets,KKR vs SRH  ·  21 Apr 2019
+11330,2019,2019-04-21,PA Patel,RCB,Royal Challengers Bangalore,CSK,M Chinnaswamy Stadium,0,Normal,1 run,RCB vs CSK  ·  21 Apr 2019
+11331,2019,2019-04-22,RR Pant,DC,Delhi Capitals,RR,Sawai Mansingh Stadium,0,Normal,6 wickets,RR vs DC  ·  22 Apr 2019
+11332,2019,2019-04-23,SR Watson,CSK,Chennai Super Kings,SRH,"MA Chidambaram Stadium, Chepauk",0,Normal,6 wickets,SRH vs CSK  ·  23 Apr 2019
+11333,2019,2019-04-24,AB de Villiers,RCB,Royal Challengers Bangalore,KXIP,M Chinnaswamy Stadium,0,Normal,17 runs,RCB vs KXIP  ·  24 Apr 2019
+11334,2019,2019-04-25,VR Aaron,RR,Rajasthan Royals,KKR,Eden Gardens,0,Normal,3 wickets,KKR vs RR  ·  25 Apr 2019
+11335,2019,2019-04-26,RG Sharma,MI,Mumbai Indians,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,46 runs,MI vs CSK  ·  26 Apr 2019
+11336,2019,2019-04-27,JD Unadkat,RR,Rajasthan Royals,SRH,Sawai Mansingh Stadium,0,Normal,7 wickets,SRH vs RR  ·  27 Apr 2019
+11337,2019,2019-04-28,S Dhawan,DC,Delhi Capitals,RCB,Feroz Shah Kotla,0,Normal,16 runs,DC vs RCB  ·  28 Apr 2019
+11338,2019,2019-04-28,AD Russell,KKR,Kolkata Knight Riders,MI,Eden Gardens,0,Normal,34 runs,KKR vs MI  ·  28 Apr 2019
+11339,2019,2019-04-29,DA Warner,SRH,Sunrisers Hyderabad,KXIP,"Rajiv Gandhi International Stadium, Uppal",0,Normal,45 runs,SRH vs KXIP  ·  29 Apr 2019
+11341,2019,2019-05-01,MS Dhoni,CSK,Chennai Super Kings,DC,"MA Chidambaram Stadium, Chepauk",0,Normal,80 runs,CSK vs DC  ·  01 May 2019
+11342,2019,2019-05-02,JJ Bumrah,MI,Mumbai Indians,SRH,Wankhede Stadium,0,Tie,Super Over,MI vs SRH  ·  02 May 2019
+11343,2019,2019-05-03,S Gill,KKR,Kolkata Knight Riders,KXIP,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,7 wickets,KXIP vs KKR  ·  03 May 2019
+11344,2019,2019-05-04,A Mishra,DC,Delhi Capitals,RR,Feroz Shah Kotla,0,Normal,5 wickets,RR vs DC  ·  04 May 2019
+11345,2019,2019-05-04,S Hetmyer,RCB,Royal Challengers Bangalore,SRH,M Chinnaswamy Stadium,0,Normal,4 wickets,SRH vs RCB  ·  04 May 2019
+11346,2019,2019-05-05,KL Rahul,KXIP,Kings XI Punjab,CSK,"Punjab Cricket Association IS Bindra Stadium, Mohali",0,Normal,6 wickets,CSK vs KXIP  ·  05 May 2019
+11347,2019,2019-05-05,HH Pandya,MI,Mumbai Indians,KKR,Wankhede Stadium,0,Normal,9 wickets,KKR vs MI  ·  05 May 2019
+11412,2019,2019-05-07,AS Yadav,MI,Mumbai Indians,CSK,"MA Chidambaram Stadium, Chepauk",0,Normal,6 wickets,CSK vs MI  ·  07 May 2019
+11413,2019,2019-05-08,RR Pant,DC,Delhi Capitals,SRH,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,2 wickets,SRH vs DC  ·  08 May 2019
+11414,2019,2019-05-10,F du Plessis,CSK,Chennai Super Kings,DC,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Normal,6 wickets,DC vs CSK  ·  10 May 2019
+11415,2019,2019-05-12,JJ Bumrah,MI,Mumbai Indians,CSK,"Rajiv Gandhi International Stadium, Uppal",1,Normal,1 run,MI vs CSK  ·  12 May 2019

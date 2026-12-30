@@ -1,0 +1,95 @@
+TestID,Measure,FilterContext,Expected,Format,DaxUnderTest
+T01,Matches,All,756.0,int,[Matches]
+T02,No Results,All,4.0,int,[No Results]
+T03,Decided Matches,All,752.0,int,[Decided Matches]
+T04,Super Over Matches,All,9.0,int,[Super Over Matches]
+T05,DL Matches,All,19.0,int,[DL Matches]
+T06,Normal-Result Matches,All,743.0,int,[Normal-Result Matches]
+T07_MI_M,Matches,Team=MI,187.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""MI"" )"
+T07_MI_W,Wins,Team=MI,109.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""MI"" )"
+T07_MI_P,Win %,Team=MI,0.582888,pct,"CALCULATE ( [Win %], dim_Team[TeamKey] = ""MI"" )"
+T07_CSK_M,Matches,Team=CSK,164.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""CSK"" )"
+T07_CSK_W,Wins,Team=CSK,100.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""CSK"" )"
+T07_CSK_P,Win %,Team=CSK,0.609756,pct,"CALCULATE ( [Win %], dim_Team[TeamKey] = ""CSK"" )"
+T07_DC_M,Matches,Team=DC,177.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""DC"" )"
+T07_DC_W,Wins,Team=DC,77.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""DC"" )"
+T07_DC_P,Win %,Team=DC,0.44,pct,"CALCULATE ( [Win %], dim_Team[TeamKey] = ""DC"" )"
+T07_RPS_M,Matches,Team=RPS,30.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""RPS"" )"
+T07_RPS_W,Wins,Team=RPS,15.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""RPS"" )"
+T07_RPS_P,Win %,Team=RPS,0.5,pct,"CALCULATE ( [Win %], dim_Team[TeamKey] = ""RPS"" )"
+T07_SRH_M,Matches,Team=SRH,108.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""SRH"" )"
+T07_SRH_W,Wins,Team=SRH,58.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""SRH"" )"
+T07_SRH_P,Win %,Team=SRH,0.537037,pct,"CALCULATE ( [Win %], dim_Team[TeamKey] = ""SRH"" )"
+T07_DCH_M,Matches,Team=DCH,75.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""DCH"" )"
+T07_DCH_W,Wins,Team=DCH,29.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""DCH"" )"
+T07_DCH_P,Win %,Team=DCH,0.386667,pct,"CALCULATE ( [Win %], dim_Team[TeamKey] = ""DCH"" )"
+T08_MI,Titles,Team=MI,4.0,int,"CALCULATE ( [Titles], dim_Team[TeamKey] = ""MI"" )"
+T08_CSK,Titles,Team=CSK,3.0,int,"CALCULATE ( [Titles], dim_Team[TeamKey] = ""CSK"" )"
+T08_KKR,Titles,Team=KKR,2.0,int,"CALCULATE ( [Titles], dim_Team[TeamKey] = ""KKR"" )"
+T08_RR,Titles,Team=RR,1.0,int,"CALCULATE ( [Titles], dim_Team[TeamKey] = ""RR"" )"
+T08_DCH,Titles,Team=DCH,1.0,int,"CALCULATE ( [Titles], dim_Team[TeamKey] = ""DCH"" )"
+T08_SRH,Titles,Team=SRH,1.0,int,"CALCULATE ( [Titles], dim_Team[TeamKey] = ""SRH"" )"
+T08_ALL,Titles,All teams (= seasons),12.0,int,[Titles]
+T09,Matches,Season=2013,76.0,int,"CALCULATE ( [Matches], dim_Season[Season] = 2013 )"
+T10a,Wins,"Team=CSK, Season=2019",10.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""CSK"", dim_Season[Season] = 2019 )"
+T10b,Wins,"Team=MI, Season=2013",13.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""MI"", dim_Season[Season] = 2013 )"
+T10c,Wins,"Team=RR, Season=2008",13.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""RR"", dim_Season[Season] = 2008 )"
+T11_MICSK_M,Matches,MI v CSK,28.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""MI"", dim_Opponent[OpponentKey] = ""CSK"" )"
+T11_MICSK_A,Wins (A),MI v CSK,17.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""MI"", dim_Opponent[OpponentKey] = ""CSK"" )"
+T11_MICSK_B,Losses (A) = B wins,MI v CSK,11.0,int,"CALCULATE ( [Losses], dim_Team[TeamKey] = ""MI"", dim_Opponent[OpponentKey] = ""CSK"" )"
+T11_KKRRCB_M,Matches,KKR v RCB,24.0,int,"CALCULATE ( [Matches], dim_Team[TeamKey] = ""KKR"", dim_Opponent[OpponentKey] = ""RCB"" )"
+T11_KKRRCB_A,Wins (A),KKR v RCB,14.0,int,"CALCULATE ( [Wins], dim_Team[TeamKey] = ""KKR"", dim_Opponent[OpponentKey] = ""RCB"" )"
+T11_KKRRCB_B,Losses (A) = B wins,KKR v RCB,10.0,int,"CALCULATE ( [Losses], dim_Team[TeamKey] = ""KKR"", dim_Opponent[OpponentKey] = ""RCB"" )"
+T13,Toss Win Conversion %,All,0.522207,pct,[Toss Win Conversion %]
+T14,Bat-First Win %,All,0.445491,pct,[Bat-First Win %]
+T15,Chase Win %,All,0.554509,pct,[Chase Win %]
+T16,Chose Field %,All,0.612434,pct,[Chose Field %]
+T17,POM Awards,All,752.0,int,[POM Awards]
+T18,Players Awarded,All,226.0,int,[Players Awarded]
+T19_Gayle,POM Awards,Player=CH Gayle,21.0,int,"CALCULATE ( [POM Awards], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T19_ABD,POM Awards,Player=AB de Villiers,20.0,int,"CALCULATE ( [POM Awards], dim_Player[PlayerKey] = ""AB de Villiers"" )"
+T19_Dhoni,POM Awards,Player=MS Dhoni,17.0,int,"CALCULATE ( [POM Awards], dim_Player[PlayerKey] = ""MS Dhoni"" )"
+T19_Rohit,POM Awards,Player=RG Sharma,17.0,int,"CALCULATE ( [POM Awards], dim_Player[PlayerKey] = ""RG Sharma"" )"
+T19_Kohli,POM Awards,Player=V Kohli,12.0,int,"CALCULATE ( [POM Awards], dim_Player[PlayerKey] = ""V Kohli"" )"
+T20a,Peak Season Awards,Player=CH Gayle,6.0,int,"CALCULATE ( [Peak Season Awards], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T20b,Seasons With Award,Player=CH Gayle,8.0,int,"CALCULATE ( [Seasons With Award], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T20c,Teams Represented,Player=CH Gayle,3.0,int,"CALCULATE ( [Teams Represented], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T20d,Finals Awards,Player=RG Sharma,1.0,int,"CALCULATE ( [Finals Awards], dim_Player[PlayerKey] = ""RG Sharma"" )"
+T21,Player Rank (dense),Player=RG Sharma,3.0,int,"CALCULATE ( [Player Rank], dim_Player[PlayerKey] = ""RG Sharma"" )"
+T22_Eden,Matches,Venue=Eden Gardens,77.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""Eden Gardens"" )"
+T22_Chinnaswamy,Matches,Venue=M Chinnaswamy Stadium,80.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""M Chinnaswamy Stadium"" )"
+T22_Wankhede,Matches,Venue=Wankhede Stadium,73.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""Wankhede Stadium"" )"
+T22_Kotla,Matches,Venue=Feroz Shah Kotla,74.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""Feroz Shah Kotla"" )"
+T22_Mohali,Matches,"Venue=Punjab Cricket Association IS Bindra Stadium, Mohali",56.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""Punjab Cricket Association IS Bindra Stadium, Mohali"" )"
+T22_Chepauk,Matches,"Venue=MA Chidambaram Stadium, Chepauk",57.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""MA Chidambaram Stadium, Chepauk"" )"
+T22_Uppal,Matches,"Venue=Rajiv Gandhi International Stadium, Uppal",64.0,int,"CALCULATE ( [Matches], dim_Venue[VenueKey] = ""Rajiv Gandhi International Stadium, Uppal"" )"
+T23,Max Win Margin (Runs),"All, non-D/L",146.0,int,[Max Win Margin (Runs)]
+T24,Avg Win Margin (Runs),"non-D/L, runs wins",30.168712,dec,[Avg Win Margin (Runs)]
+T25,Avg Win Margin (Wkts),"non-D/L, wkts wins",6.21608,dec,[Avg Win Margin (Wkts)]
+T26,Venues Used,All,34.0,int,[Venues Used]
+T27,Franchises,All,13.0,int,[Franchises]
+T28,Seasons,All,12.0,int,[Seasons]
+T29,Cities,All,31.0,int,[Cities]
+T30,Dates repaired,Power Query audit,235.0,int,"CALCULATE ( COUNTROWS ( fact_Match ), fact_Match[DateWasRepaired] = TRUE () )"
+T31,Toss Win Conversion %,Team=MI,0.56701,pct,"CALCULATE ( [Toss Win Conversion %], dim_Team[TeamKey] = ""MI"" )"
+T32,Chase Win %,Team=CSK,0.662162,pct,"CALCULATE ( [Chase Win %], dim_Team[TeamKey] = ""CSK"" )"
+T33,Super Over Wins,Team=MI,2.0,int,"CALCULATE ( [Super Over Wins], dim_Team[TeamKey] = ""MI"" )"
+T34a,Team Appearances,All,1512.0,int,[Team Appearances]
+T34b,Team Appearances,Team=MI,187.0,int,"CALCULATE ( [Team Appearances], dim_Team[TeamKey] = ""MI"" )"
+T35,Finals Played,Team=MI,5.0,int,"CALCULATE ( [Finals Played], dim_Team[TeamKey] = ""MI"" )"
+T36a,Toss Wins,Team=MI,98.0,int,"CALCULATE ( [Toss Wins], dim_Team[TeamKey] = ""MI"" )"
+T36b,Toss Win %,Team=MI,0.524064,pct,"CALCULATE ( [Toss Win %], dim_Team[TeamKey] = ""MI"" )"
+T37,Chase Advantage (pp),Team=CSK,8.912845,dec,"CALCULATE ( [Chase Advantage (pp)], dim_Team[TeamKey] = ""CSK"" )"
+T38,Chose Bat %,All,0.387566,pct,[Chose Bat %]
+T39a,First Award Season,Player=CH Gayle,2009.0,int,"CALCULATE ( [First Award Season], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T39b,Last Award Season,Player=CH Gayle,2019.0,int,"CALCULATE ( [Last Award Season], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T39c,Award Share %,Player=CH Gayle,0.027926,pct,"CALCULATE ( [Award Share %], dim_Player[PlayerKey] = ""CH Gayle"" )"
+T40,Top POM Player Awards,All,21.0,int,[Top POM Player Awards]
+T41a,Win % Prior Season,"Team=MI, Season=2014",0.684211,pct,"CALCULATE ( [Win % Prior Season], dim_Team[TeamKey] = ""MI"", dim_Season[Season] = 2014 )"
+T41b,Win % Change (pp),"Team=MI, Season=2014",-21.754386,dec,"CALCULATE ( [Win % Change (pp)], dim_Team[TeamKey] = ""MI"", dim_Season[Season] = 2014 )"
+T42,Venue Matches Share,Venue=Eden Gardens,0.101852,pct,"CALCULATE ( [Venue Matches Share], dim_Venue[VenueKey] = ""Eden Gardens"" )"
+T43_DC,Seasons,Team=DC,12.0,int,"CALCULATE ( [Seasons], dim_Team[TeamKey] = ""DC"" )"
+T43_KTK,Seasons,Team=KTK,1.0,int,"CALCULATE ( [Seasons], dim_Team[TeamKey] = ""KTK"" )"
+T43_SRH,Seasons,Team=SRH,7.0,int,"CALCULATE ( [Seasons], dim_Team[TeamKey] = ""SRH"" )"
+T43_DCH,Seasons,Team=DCH,5.0,int,"CALCULATE ( [Seasons], dim_Team[TeamKey] = ""DCH"" )"
+T44,Venues Used,Season=2009,8.0,int,"CALCULATE ( [Venues Used], dim_Season[Season] = 2009 )"
